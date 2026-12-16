@@ -56,3 +56,5 @@ Some losses matter more than others. Losing a library card is an inconvenience. 
 * **Temporary credentials** can be issued on the spot after an in-person check, valid for a short time.
 
 [Exclusion, fraud and coercion in practice](../rights-risks-and-safeguards/exclusion-fraud-and-coercion-in-practice.md) follows these situations through for four people.
+
+Recovering a credential should allow the holder to inspect and suspend [permissions already issued](../superintelligence-and-identity/agent-authority.md). Record the effective time of withdrawal and distinguish outstanding commitments from new ones.

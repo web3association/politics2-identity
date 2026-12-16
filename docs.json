@@ -106,6 +106,17 @@
         ]
       },
       {
+        "group": "Superintelligence and identity",
+        "pages": [
+          "superintelligence-and-identity/convincing-impersonation",
+          "superintelligence-and-identity/proof-of-personhood",
+          "superintelligence-and-identity/agent-authority",
+          "superintelligence-and-identity/portable-reputation",
+          "superintelligence-and-identity/inference-across-services",
+          "superintelligence-and-identity/wrongful-exclusion"
+        ]
+      },
+      {
         "group": "Adoption and evaluation",
         "pages": [
           "adoption-and-evaluation/routes-to-adoption",

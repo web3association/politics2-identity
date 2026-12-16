@@ -38,3 +38,5 @@ Should Web3 networks give each person one vote? [Governance](https://governance.
 | Role of unique-person checks | Central, and met by registers that already list each member once | Not needed for tax-based voting power, and not yet practical at global scale |
 
 The same identity tools serve both, but the rules on how much each person counts differ, and should. Until distinct people can be told apart across a global network at reasonable cost, the designs above remain theoretical, and tax-based voting power avoids the problem altogether.
+
+A project can require [one claim per eligible person](../superintelligence-and-identity/proof-of-personhood.md) for a specific distribution while leaving general network use open. Correct errors in the source register first. Network-wide proof raises separate questions of cost, feasibility and privacy.

@@ -54,3 +54,5 @@ A credential designed for one purpose can become required for others. Age checks
 * Rules limiting what verifiers collect and keep, with penalties for breaches.
 * Private payment options on Web3 networks.
 * Regular independent audits of issuers, wallets and major verifiers.
+
+Review [what repeated proofs disclose together](../superintelligence-and-identity/inference-across-services.md). Include timing and requests for help across services using the same supplier.

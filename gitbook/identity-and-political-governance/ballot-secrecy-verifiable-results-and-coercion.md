@@ -54,3 +54,5 @@ None is perfect. Re-voting only helps if the voter has a private moment before t
 ## Why identity is not the same as secure voting
 
 A strong credential proves that someone may vote. On its own it does nothing to keep the ballot secret, the count honest or the voter free from pressure. A referendum system needs all four, and the safeguards for each should be judged separately. Their cost is part of the comparison in [could referendums become cheaper and more frequent?](could-referendums-become-cheaper-and-more-frequent.md)
+
+Check whether an assistance service can [combine timing and eligibility records](../superintelligence-and-identity/inference-across-services.md) to infer a ballot. Offer a private route independent of the assistant.

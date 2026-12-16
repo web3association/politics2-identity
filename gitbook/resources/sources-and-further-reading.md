@@ -209,3 +209,12 @@ Research on the history of body measurement, fingerprinting and criminal identif
 [**Creditworthy: A History of Consumer Surveillance and Financial Identity in America**](https://cup.columbia.edu/book/creditworthy/9780231216630/) **(2017), Josh Lauer**
 
 Research on the growth of credit bureaus, credit scoring and financial identity.
+
+<br>
+
+## Superintelligence and identity
+
+<br>
+
+**[NIST, Identity Proofing and Enrollment (2025)](https://pages.nist.gov/800-63-4/sp800-63a/ial-general/)**
+Describes requirements for identity proofing. The advisory consultation uses invented detection rates.

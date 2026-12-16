@@ -1,5 +1,7 @@
 # Connections to related topics
 
+[Money](https://money.economy2.org) explains why an agent might trade, [permission](../superintelligence-and-identity/agent-authority.md) limits the trade and [Law](https://law.politics2.org) considers a remedy if the service exceeds those limits.
+
 Identity connects to related topics on three websites. Each connection below is anchored in a specific problem that the other topic raises.
 
 <br>

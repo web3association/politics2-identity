@@ -57,3 +57,9 @@ A record should show who made each claim, so a false one can be traced and chall
 ## Would every Web3 network have to use one person, one vote?
 
 No. [Governance](https://governance.web3treasuries.org) favours voting power based on the tax people pay to a network, because people can leave a network easily and equal votes per account invite fake accounts. Tax-based voting power also avoids having to show that each account belongs to a distinct person, which nobody can yet do across a global network at reasonable cost. See [unique people and voting power in Web3](../identity-and-web3-networks/unique-people-and-voting-power-in-web3.md).
+
+<br>
+
+## When superintelligence can imitate people, who needs to prove they are a person?
+
+Check [one person per entitlement](../superintelligence-and-identity/proof-of-personhood.md) for a ballot or individual dividend. People using translation can still speak for themselves. A [flag](../superintelligence-and-identity/wrongful-exclusion.md) calls for review before anyone loses a place.

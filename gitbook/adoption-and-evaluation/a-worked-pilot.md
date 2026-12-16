@@ -29,6 +29,8 @@ Before changing anything, record the cost and performance of the current approac
 
 Run two or three advisory consultations, such as the park decision, with credentials and the existing route side by side. Test participation through each route, recovery for people who lose phones or cards, appeals for people wrongly excluded, privacy by checking whether responses can be linked to people, and security through independent testing.
 
+In a separate [illustrative consultation](../superintelligence-and-identity/wrongful-exclusion.md), 90 of 288 flags are correct. Test how many of the other 198 people can obtain a decision before the consultation closes. Keep this exercise separate from the binding vote.
+
 <br>
 
 ## Stage 4: measure

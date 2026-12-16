@@ -46,3 +46,5 @@ A false negative review or a malicious attestation can damage someone unfairly. 
 ## Specific to each community, not one global score
 
 A person can be trusted as a plumber and distrusted as a driver. Reputation is most useful when it stays tied to the community and the kind of dealing it came from. Combining everything into one global score invites the problems described in [accountability without a social credit system](accountability-without-a-social-credit-system.md), where a mistake in one part of life follows a person into every other.
+
+A circle of mutual endorsements can arise among genuine colleagues or synthetic accounts. Ask [which outcomes an independent customer can verify](../superintelligence-and-identity/portable-reputation.md) before relying on the references.

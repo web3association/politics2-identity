@@ -55,3 +55,5 @@ The argument in these pages combines established facts, reasonable inferences an
 ## What would change the conclusion
 
 The proposals should be judged by pilots with criteria published in advance, as [a worked pilot](../adoption-and-evaluation/a-worked-pilot.md) sets out. Evidence that credentials exclude more people than existing processes, that they are linked across uses despite the safeguards, or that the savings do not appear would count against expanding them. Evidence that wrongful exclusions fall, privacy holds and costs fall would count in their favour.
+
+Evidence that people can establish a claimed identity under [a proofing standard](https://pages.nist.gov/800-63-4/sp800-63a/ial-general/) leaves open how well a service detects imitation. Report [missed cases, false alarms and abandonment](../superintelligence-and-identity/wrongful-exclusion.md) using independently checked outcomes and the actual prevalence of invalid attempts.

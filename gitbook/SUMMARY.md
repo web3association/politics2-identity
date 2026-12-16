@@ -73,6 +73,15 @@
 * [When a decision is wrong: errors, appeals and redress](rights-risks-and-safeguards/errors-appeals-and-redress.md)
 * [Who governs the identity system?](rights-risks-and-safeguards/who-governs-the-identity-system.md)
 
+## Superintelligence and identity
+
+* [When a convincing identity costs almost nothing](superintelligence-and-identity/convincing-impersonation.md)
+* [When is proof of personhood worth requiring?](superintelligence-and-identity/proof-of-personhood.md)
+* [What may an agent do in my name?](superintelligence-and-identity/agent-authority.md)
+* [Can a reputation still travel?](superintelligence-and-identity/portable-reputation.md)
+* [What do separate proofs reveal together?](superintelligence-and-identity/inference-across-services.md)
+* [What if the wrong person is turned away?](superintelligence-and-identity/wrongful-exclusion.md)
+
 ## Adoption and evaluation
 
 * [Routes to adoption](adoption-and-evaluation/routes-to-adoption.md)

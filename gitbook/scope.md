@@ -12,6 +12,7 @@
 * **Identity, reputation and collateral:** Credentials for roles and their terms, records of work, trust networks, identity as collateral, smaller deposits, capped guarantees and accountability without a social credit system.
 * **Wider uses of identity:** Public services, acting with authority on behalf of others, and online communities.
 * **Rights, risks and safeguards:** Privacy, exclusion, fraud, errors, appeals and who governs the identity system.
+* **Superintelligence and identity:** How to distinguish imitation from authorised assistance, limit disclosure and correct errors before participation closes.
 * **Adoption and evaluation:** Routes to adoption and a worked pilot from first credential to a regional vote.
 * **Identity systems in practice:** National e-ID in Estonia and India, and credential wallets in the European Union and Switzerland.
 * **Evidence and open questions:** What the evidence establishes, what remains uncertain and what would count against each claim.

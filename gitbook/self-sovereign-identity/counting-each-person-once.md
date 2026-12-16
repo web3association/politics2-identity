@@ -51,3 +51,5 @@ The same technique gives one vote per referendum, one response per survey or one
 * **Enrolment errors.** A wrongful exclusion from a register is often permanent in practice, because it is hard to prove that you are not someone already registered.
 * **Control of the register.** Whoever keeps the register can include or exclude people, so registers need the correction and appeal routes described in [when a decision is wrong](../rights-risks-and-safeguards/errors-appeals-and-redress.md).
 * **Open networks.** Counting each person once across a global network, where no shared register exists, is far harder. Whether it can be done at scale and at reasonable cost is an open question, listed in [what the evidence establishes and what remains uncertain](../evidence-and-open-questions/what-the-evidence-establishes.md).
+
+Test the starting register for missing residents and duplicate records. Two valid credentials can refer to one person. Allow correction before relying on [uniqueness within a particular decision](../superintelligence-and-identity/proof-of-personhood.md).

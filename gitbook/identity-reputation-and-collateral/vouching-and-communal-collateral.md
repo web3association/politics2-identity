@@ -61,3 +61,5 @@ Safeguards include capping the total any one person can guarantee, a cooling-off
 * The landlord can check that Ben is a real and distinct person, and that his guarantees do not exceed a safe total, without learning his finances.
 * Disputes are easier to resolve because the terms are recorded.
 * Ben's record of honoured guarantees can itself become evidence that he is trustworthy.
+
+Where a fund backs [an agent's commitments](../superintelligence-and-identity/portable-reputation.md), name the responsible member, maximum loss, expiry and appeal procedure. Check whether the fund can meet several claims together.
