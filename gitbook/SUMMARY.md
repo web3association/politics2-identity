@@ -73,7 +73,7 @@
 * [When a decision is wrong: errors, appeals and redress](rights-risks-and-safeguards/errors-appeals-and-redress.md)
 * [Who governs the identity system?](rights-risks-and-safeguards/who-governs-the-identity-system.md)
 
-## Superintelligence and identity
+## Superintelligence <a href="#superintelligence-and-identity" id="superintelligence-and-identity"></a>
 
 * [When a convincing identity costs almost nothing](superintelligence-and-identity/convincing-impersonation.md)
 * [When is proof of personhood worth requiring?](superintelligence-and-identity/proof-of-personhood.md)

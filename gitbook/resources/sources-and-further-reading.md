@@ -212,7 +212,7 @@ Research on the growth of credit bureaus, credit scoring and financial identity.
 
 <br>
 
-## Superintelligence and identity
+## Superintelligence
 
 <br>
 
