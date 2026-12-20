@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Identity
+  structure:
+    - type: space
+      key: space-1
+      title: Identity
+      path: identity
+      default: true
+      content:
+        directory: ./gitbook
