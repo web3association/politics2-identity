@@ -10,7 +10,7 @@ With the right safeguards, this could make local votes cheap enough to hold more
 
 <br>
 
-## Outcomes
+## Desired outcomes
 
 * People control their own identity, and no single company, platform or government controls it for them.
 * People can show what they need to take part without revealing more than the decision requires.
