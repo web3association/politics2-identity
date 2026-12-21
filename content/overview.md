@@ -8,7 +8,7 @@ Each is a question about identity, though not about a single identity that follo
 
 With the right safeguards, this could make local votes cheap enough to hold more often, give people a portable record of the roles they have held, including overseeing AI agents, and let a good record or a friend's capped guarantee stand in for some of the cash now demanded as a deposit.
 
-## Outcomes
+## Desired outcomes
 
 * People control their own identity, and no single company, platform or government controls it for them.
 * People can show what they need to take part without revealing more than the decision requires.
