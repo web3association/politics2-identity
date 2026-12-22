@@ -38,14 +38,16 @@ In a separate [illustrative consultation](../superintelligence-and-identity/wron
 
 ## Stage 5: decide whether to expand, revise or stop
 
-State in advance which results would justify each choice:
+Before the pilot, agree limits for wrongful exclusions, duplicate or ineligible responses and the time available for appeals. Compare the same measures across groups and against the existing process.
 
-* **Expand** to a binding regional vote if wrongful exclusions are lower than under the existing process, no privacy failures were found, and each further consultation costs less.
+* **Expand** to a rehearsal of a regional vote if exclusions fall, the agreed limits are met, independent checks find no privacy failure and each further consultation costs less.
 * **Revise** if some groups were left out, recovery was too slow or costs were higher than expected.
 * **Stop** if credentials excluded more people than the existing process, a serious privacy or security failure occurred, or the savings did not appear.
 
 Publishing the criteria before the pilot stops them being adjusted afterwards to fit the results. [Money](https://money.economy2.org) takes the same approach to piloting a holding charge, setting out in advance how it would be reviewed and, if necessary, stopped.
 
-## Stage 6: a binding regional vote
+## Should the region hold a binding vote?
 
-Only after successful advisory consultations should a binding vote be held, with the full safeguards for ballot secrecy, verifiable results and resistance to coercion described in [ballot secrecy, verifiable results and coercion](../identity-and-political-governance/ballot-secrecy-verifiable-results-and-coercion.md), and with paper voting still available.
+In the rehearsal, assume the council can no longer rely on the credentials already issued. Include people who have already voted, moved home or lost a device. Record separately how many residents were wrongly denied a permitted replacement vote and how many secured a second counted vote. If the proposal allows [split delegation](../identity-and-political-governance/direct-voting-and-delegating-voting-power.md#what-if-alice-has-two-delegates-and-a-replacement-credential), repeat the rehearsal with one delegate unreachable. Check that everyone entitled to vote has a reachable route, duplicate votes are caught and appeals finish in time. Budget for [repeated checks over several years](../superintelligence-and-identity/p-versus-np-and-control-of-identity.md) if digital evidence remains unreliable.
+
+Require separate evidence of [ballot secrecy, verifiable results and resistance to coercion](../identity-and-political-governance/ballot-secrecy-verifiable-results-and-coercion.md) before any binding use. Keep paper voting available. If only the staffed polling station meets these conditions, use it for the binding vote even if digital consultations saved money.

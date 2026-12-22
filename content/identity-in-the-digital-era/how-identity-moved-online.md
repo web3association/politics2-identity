@@ -14,7 +14,7 @@ For most of history, identity was checked face to face. A shopkeeper recognised 
 * **Platform logins.** From the late 2000s, large platforms offered to sign people in to other services, so that one account could unlock many. This was convenient, but it made a few companies the gatekeepers of online identity. [Centralised and federated identity](../types-of-identity-system/centralised-and-federated-identity.md) compares the two approaches.
 * **Identity checks for finance.** Banks and payment firms must verify their customers' identities under anti-money-laundering rules, known as know-your-customer or KYC checks. Online, this usually means uploading a photo of a passport and a selfie, checked by a specialist firm.
 * **National electronic identity.** Some countries issue digital identities that work across public and private services. Estonia's, issued since 2002, is used for everything from tax returns to voting, as [national e-ID in practice](../identity-systems-in-practice/estonia-and-india.md) describes.
-* **Persistent pseudonyms and wallets.** Online communities, open-source projects and Web3 networks let people build a reputation under a consistent name that need not be their legal one. A Web3 wallet is a set of cryptographic keys that can sign messages and hold assets, without any company issuing it.
+* **Persistent pseudonyms and wallets.** Online communities, open-source projects and Web3 networks let people build a reputation under a consistent name that need not be their legal one. A [Web3 wallet](../identity-and-web3-networks/wallets-pseudonyms-and-a-defensible-identity.md) can let someone manage assets and sign messages without having to obtain an account from a company.
 
 ## The internet had no identity layer
 

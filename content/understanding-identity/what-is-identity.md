@@ -23,7 +23,7 @@ Sam has volunteered at a community food bank for three years and comes back afte
 * **Authentication.** Sam signs in to the volunteer rota with a password and a code sent to a phone. Authentication confirms that whoever is using an account holds the keys it was issued with, which is usually, but not always, the person it belongs to.
 * **Authorisation.** Sam asks to order supplies with the food bank's card. Being recognised and signed in is not enough. Spending community funds needs a separate decision by whoever controls the funds, recorded so that others can check it.
 
-The same distinctions recur throughout these pages. A wallet signature authenticates a key but does not identify a person, as [wallets, pseudonyms and a defensible identity](../identity-and-web3-networks/wallets-pseudonyms-and-a-defensible-identity.md) explains. A residency credential identifies someone as a resident but does not authorise them to spend a council's money. Many failures of identity systems come from treating one of these steps as if it were another.
+The same distinctions recur throughout these pages. A reliable wallet signature can give evidence of key use while leaving the identity of the person behind it open, as [wallets, pseudonyms and a defensible identity](../identity-and-web3-networks/wallets-pseudonyms-and-a-defensible-identity.md) explains. A residency credential identifies someone as a resident but does not authorise them to spend a council's money. Many failures of identity systems come from treating one of these steps as if it were another.
 
 ## Attributes, identifiers, claims, credentials and permissions
 

@@ -1,21 +1,26 @@
 ---
 description: >-
-  What a wallet signature proves, why one person may hold many wallets, and what
+  What a wallet signature can establish, why one person may hold many wallets, and what
   makes an identity hard to fake and hard to take away.
 ---
 
 # Wallets, pseudonyms and a defensible identity
 
-A wallet is the basic unit of identity on a Web3 network, and it is easy to misunderstand. A wallet signature proves something precise and limited, and most uses of identity need more.
+A supplier receives an order signed through Alice's wallet. Has Alice agreed to buy the goods? The supplier needs to know how the wallet is controlled and what she allowed anyone else to do.
 
-## What a wallet signature proves
+## What can a wallet signature establish?
 
-A wallet is a pair of cryptographic keys. Signing a message with the private key proves that whoever signed holds that key at that moment. It does not prove:
+A wallet lets someone manage credentials and approve instructions. In a simple wallet, when the signing and checking methods are reliable, a valid signature is evidence that the corresponding private key was used to sign that message. Alice may sign directly, use a custodian or share control with other people. Several approvals may be required.
 
-* who holds the key;
-* that the holder is a person rather than a program;
-* that the holder has only one wallet;
-* that the key has not been shared, sold or stolen.
+Even when the check works, the supplier still needs answers to several questions.
+
+* Who controlled the wallet at the time?
+* Did a person or a program act?
+* Could the same person be using several wallets?
+* Could someone have shared, sold or stolen the key?
+* Was this purchase within a [mandate that still applied](../superintelligence-and-identity/agent-authority.md)?
+
+If a whole class of signatures comes into doubt, asking for another signature of the same kind may settle nothing. Allow the holder to [challenge the order and restore access](../self-sovereign-identity/recovery-expiry-revocation-and-correction.md) using independent evidence. A failure to confirm an order also leaves open whether an honest supplier has already acted on it.
 
 ## One person, many wallets
 
@@ -33,7 +38,7 @@ People have good reasons to hold several wallets: one for savings, one for every
 
 A defensible identity is one that holds up when challenged. In practical terms it is:
 
-* **Hard to impersonate.** Others cannot use it without the holder's keys, and the keys are protected.
+* **Hard to impersonate.** Someone who controls one device should still have to establish their authority before taking over the identity or transferring important rights.
 * **Hard to take away.** No single platform or issuer can delete it, because credentials from many sources support it.
 * **Recoverable.** Losing a device does not mean losing the identity, as [recovery, expiry, revocation and correction](../self-sovereign-identity/recovery-expiry-revocation-and-correction.md) describes.
 * **Portable.** It works across networks and services.
@@ -50,4 +55,4 @@ A pseudonym is enough for most participation. A network needs more when it is:
 * giving someone authority over shared funds, where it needs accountability;
 * resolving a dispute, where someone may need to be identified to a court.
 
-In each case the evidence should go only to the party that needs it, and the pseudonym can stay public. Private transactions can keep payment details hidden from everyone except those entitled to see them.
+In each case the evidence should go only to the party that needs it, and the pseudonym can stay public. A payment may still identify someone if the amount, date and purpose are distinctive. Check what the parties can [learn by combining records](../self-sovereign-identity/proving-one-fact-while-disclosing-less.md).

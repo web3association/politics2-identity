@@ -6,7 +6,7 @@ description: >-
 
 # Direct voting and delegating voting power
 
-Nobody can follow every decision. Delegation lets people vote directly on what they care about and pass the rest to someone they trust. Identity makes delegation safer by showing who holds each mandate and by stopping votes being counted twice.
+Nobody can follow every decision. Delegation lets people vote directly on what they care about and pass the rest to someone they trust. Identity checks help establish who may delegate. The election authority still has to decide which instruction counts when two arrive for the same voter.
 
 ## Alice's choices
 
@@ -14,30 +14,38 @@ Alice votes on the park herself, because she walks past the car park every day a
 
 ## Ways to delegate
 
-[Governance](https://governance.web3treasuries.org) describes delegation designs for Web3 networks. The same designs work for political decisions:
+[Governance](https://governance.web3treasuries.org) describes delegation designs for Web3 networks. For political decisions, test each design against equal voting power, secrecy and a private right to change course.
 
 * **By subject.** Delegate transport to one person and health to another, and keep planning decisions for yourself.
 * **Priority-ranked.** Name several delegates in order. If the first does not vote, the vote passes to the second.
 * **Percentage-weighted.** Split a vote between delegates, for example 60 per cent to one and 40 per cent to another.
-* **Withdrawable.** Take a delegation back at any time, or override it on a single decision by voting directly.
+* **Withdrawable.** Withdraw for future decisions at any time. Override a delegation on a current question by voting directly before the published deadline.
 
 ## What identity adds
 
-* **Verifying a delegate's mandate.** A delegate can prove how many votes they carry on a decision without revealing who delegated to them.
-* **Preventing double counting.** If Alice votes directly, her delegated vote on that decision is cancelled. The same code that stops her voting twice also stops her delegate casting her vote, as [counting each person once](../self-sovereign-identity/counting-each-person-once.md) explains.
+* **Verifying a delegate's mandate.** Require a way to check each delegate's weight without identifying the people who chose them. A change in a small group's total can reveal who withdrew.
+* **Preventing double counting.** If Alice votes directly, her own vote must replace the delegate's use of it. A [code unique to the decision](../self-sovereign-identity/counting-each-person-once.md) could identify a duplicate. Separate rules decide which instruction prevails, including if Alice withdrew the delegation at a polling station.
 * **Duration.** A delegation can carry an end date, so it lapses unless renewed. That protects people who forget they gave one.
 * **Known, accountable delegates.** A delegate's voting record can be public even when the people delegating to them are not, so voters can judge whether to keep delegating.
+
+## What if Alice has two delegates and a replacement credential?
+
+Alice assigns 60% of her transport vote to one delegate and 40% to another. In a rehearsal both delegates have already submitted their choices. Alice loses her wallet, takes her evidence to a polling station and votes directly before the deadline. The rule gives her personal vote priority. An official cancels the first share but the second service is unreachable. Accepting Alice's full ballot as well could now count 1.4 votes. Rejecting it would let a delegate decide after she intervened.
+
+Settle the weights across all routes before counting, without asking Alice to identify her choice. Let her file a challenge privately while there is time to act. A [replacement credential](../self-sovereign-identity/recovery-expiry-revocation-and-correction.md) can establish her entitlement without proving what happened to the two shares.
+
+Compare one delegate per subject and direct voting with the same private assistance. If splitting a vote offers little benefit, keep the simpler rule. If an independent official cannot verify that a direct vote replaces every share in time without revealing the voter, restrict delegation to advice for that decision. A disputed live ballot needs the [remedy set in advance](ballot-secrecy-verifiable-results-and-coercion.md#what-if-the-eligibility-check-fails-on-polling-day).
 
 ## Concentration and accountability
 
 Delegation tends to concentrate. Studies of LiquidFeedback, a platform Germany's Pirate Party used for delegated voting, found that a small number of super-voters came to hold large shares of the delegated votes. Concentration is not always bad, because trusted experts may earn it, but it needs to be visible and reversible.
 
-Useful safeguards include:
+Several safeguards can limit that power.
 
-* publishing how many votes each delegate carries;
-* capping the share any one delegate may hold;
-* delegations that expire and must be renewed;
-* easy withdrawal, so that a delegate who loses trust loses votes quickly.
+* Let observers check the full count and publish weights in a form that keeps each change private.
+* Cap the share any one delegate may hold.
+* Require regular renewal.
+* Offer [withdrawal by an independent route](../superintelligence-and-identity/agent-authority.md) before the deadline.
 
 ## Delegation markets and vote buying
 

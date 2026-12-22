@@ -10,7 +10,7 @@ Proving eligibility is only the first step of a vote. The ballot must then be ca
 
 ## From eligibility to count
 
-Following Alice's park vote:
+Take Alice's advisory park consultation. Assume the eligibility checks still work and the rules allow one submission per resident.
 
 1. **Eligibility.** Alice proves that she is a resident and produces a code unique to her and to the consultation.
 2. **Casting.** Her ballot is encrypted and submitted with the code.
@@ -35,7 +35,7 @@ A secret ballot protects voters from pressure because nobody can confirm how the
 
 Several designs resist coercion:
 
-* **Re-voting.** Estonia lets internet voters vote again as often as they like during the voting period, with only the last vote counted, and a paper vote cast in person cancels an earlier internet vote. A voter pressured once can vote again later in private.
+* **Re-voting.** [Estonia](https://www.valimised.ee/en/internet-voting/more-about-i-voting/introduction-i-voting) counts only the last online vote, and a paper ballot at a polling station takes priority over any online vote. A voter pressured once can vote again later in private.
 * **Hidden key changes.** Systems such as MACI, short for minimal anti-collusion infrastructure, let a voter secretly replace the key their votes are signed with, so a buyer cannot tell whether the vote they watched will count.
 * **In-person options.** Polling stations stay open for anyone who wants the protection of the booth.
 
@@ -43,6 +43,12 @@ None is perfect. Re-voting only helps if the voter has a private moment before t
 
 ## Why identity is not the same as secure voting
 
-A strong credential proves that someone may vote. On its own it does nothing to keep the ballot secret, the count honest or the voter free from pressure. A referendum system needs all four, and the safeguards for each should be judged separately. Their cost is part of the comparison in [could referendums become cheaper and more frequent?](could-referendums-become-cheaper-and-more-frequent.md)
+A reliable credential can supply evidence of eligibility under the voting rules. On its own it does nothing to keep the ballot secret, the count honest or the voter free from pressure. A referendum system needs all four, and the safeguards for each should be judged separately. Their cost is part of the comparison in [could referendums become cheaper and more frequent?](could-referendums-become-cheaper-and-more-frequent.md)
 
 Check whether an assistance service can [combine timing and eligibility records](../superintelligence-and-identity/inference-across-services.md) to infer a ballot. Offer a private route independent of the assistant.
+
+## What if the eligibility check fails on polling day?
+
+Let a voter who cannot use the usual credential make a claim before voting closes. An officer can compare independent evidence of residence with the participation record and allow a private ballot once eligibility is settled. A duplicate of the disputed register offers little help if that register itself is in doubt.
+
+Preserve the opportunity to vote while an urgent appeal is heard. Keep the decision about eligibility separate from any record of the choice. If the remaining uncertainty could change the result, use the [rules agreed before the vote](https://governance.politics2.org/voting-and-participation/secret-ballots-verifiable-counts-and-coercion).

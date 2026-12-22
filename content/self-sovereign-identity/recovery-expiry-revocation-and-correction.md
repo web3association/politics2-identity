@@ -1,7 +1,7 @@
 ---
 description: >-
-  A lost phone, a house move, an expired term and a credential issued in error,
-  and how each is put right without creating a second entitlement.
+  How to replace a lost or unreliable credential, protect existing rights and
+  keep people from being counted twice when many need help at once.
 ---
 
 # Recovery, expiry, revocation and correction
@@ -19,7 +19,7 @@ Credentials change. People lose phones, move house, finish terms of office and f
 
 ## Recovering access
 
-A credential lives in a wallet protected by keys. If the keys are lost, so is the credential, unless there is a way to recover them.
+If Alice loses the keys to her only wallet, she may lose access to the credentials it holds. She still lives in the same district and needs to be able to vote there.
 
 * **Reissue by the issuer.** Alice proves who she is again, and the council issues a new credential and revokes the old one. This depends on the issuer still holding a record, which is usually true for councils and less often true for one-off attestations.
 * **Social recovery.** Alice nominates people, such as friends, family or a trusted organisation, who can together authorise a new key. No single one of them can do it alone.
@@ -28,7 +28,7 @@ A credential lives in a wallet protected by keys. If the keys are lost, so is th
 
 ## Restoring access without a second entitlement
 
-Recovery creates a risk. If a lost credential can be replaced, a dishonest person could claim to have lost one and end up with two. The answer is to tie entitlements to the person's entry in the register rather than to the credential. When Alice's replacement is issued, it produces the same codes as the old one for the same purposes, as described in [counting each person once](counting-each-person-once.md). If she has already voted in a consultation, she cannot vote again with the replacement, and the old credential is revoked so it cannot be used either.
+Recovery creates a risk. If a lost credential can be replaced, a dishonest person could claim to have lost one and end up with two. The answer is to tie entitlements to the person's entry in the register rather than to the credential. Where the underlying register and checks remain reliable, require Alice's replacement to preserve her participation status for each purpose, as described in [counting each person once](counting-each-person-once.md). If the consultation allows only one submission, replacing her credential must give her no second submission. If the rules permit [a later vote to replace an earlier one](../identity-and-political-governance/ballot-secrecy-verifiable-results-and-coercion.md), preserve that right too. Check that the earlier vote or [delegated shares](../identity-and-political-governance/direct-voting-and-delegating-voting-power.md#what-if-alice-has-two-delegates-and-a-replacement-credential) no longer count.
 
 ## Expiry and revocation
 
@@ -48,3 +48,13 @@ Some losses matter more than others. Losing a library card is an inconvenience. 
 [Exclusion, fraud and coercion in practice](../rights-risks-and-safeguards/exclusion-fraud-and-coercion-in-practice.md) follows these situations through for four people.
 
 Recovering a credential should allow the holder to inspect and suspend [permissions already issued](../superintelligence-and-identity/agent-authority.md). Record the effective time of withdrawal and distinguish outstanding commitments from new ones.
+
+## What if thousands of people need replacements together?
+
+When one phone is lost the issuer can usually rely on its other records. When an entire class of credentials is suspended, check which records and alternative routes remain independent. A backup of the disputed credential may reproduce exactly the same uncertainty.
+
+Take a council with 600 affected residents and three days before a vote. At 100 assisted checks a day it can see 300 people. If all 600 need that route, half will miss the deadline. If 400 can use a separate service, the 200 remaining fit only if appointments are accessible and disputes can be resolved in time. Count residents who cannot travel or who lack the documents usually requested.
+
+Accept provisional claims through a staffed office or outreach team. Use other evidence of residence and provide an appeal outside the issuing office. Check whether an earlier vote or payment was already accepted without recording how anyone voted. If the participation record itself is unreliable, refer the affected decision to its independent authority under the published rules. Reissuing a card alone cannot establish whether a person already voted.
+
+[Estonia's experience](../identity-systems-in-practice/estonia-and-india.md) illustrates why a suspended digital certificate need not end the usefulness of a physical document. Rehearse the harder case too, where both routes depend on the same disputed register.

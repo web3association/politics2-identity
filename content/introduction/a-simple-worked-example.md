@@ -13,9 +13,9 @@ Alice moves to a new region for work. Over the next few months she takes part in
 
 When Alice registers with her new council, it checks her tenancy agreement and adds her to its register of residents, as councils already do for council tax and the electoral roll. It also issues her a residency credential, which she keeps in a wallet app on her phone, or on a card if she prefers.
 
-The council then holds a consultation on whether to turn a disused car park into a park. To take part, Alice's wallet proves two things: that she holds a valid residency credential for the area, and that she has not already taken part in this consultation. The consultation system does not learn her name or address. It sees a code that is unique to Alice and to this consultation, so a second response from her would be rejected, while her responses to other consultations cannot be linked to it.
+The council holds a consultation on turning a disused car park into a park. Suppose the council's register is accurate and the [credential checks are reliable](../superintelligence-and-identity/p-versus-np-and-control-of-identity.md). Alice's wallet shows she qualifies and presents a code unique to her and to this consultation. The council can reject a second use of that code without asking for her name or address. Codes alone need reveal no link between her responses to different consultations.
 
-Alice votes on the park herself. Regional transport plans come up more often and she knows less about them, so she delegates her vote on transport to a neighbour who follows the subject closely. She can withdraw the delegation at any time, or override it on a particular decision by voting herself.
+Alice votes on the park herself. Regional transport plans come up more often and she knows less about them, so she delegates her vote on transport to a neighbour who follows the subject closely. She can withdraw for future decisions at any time or [override a delegate on a current question](../identity-and-political-governance/direct-voting-and-delegating-voting-power.md) by voting herself before the deadline.
 
 The council knows that Alice is a resident, as it did before. The consultation system knows that an eligible resident took part once. Nobody can tell from the credential how she voted.
 
@@ -33,7 +33,7 @@ The landlord learns what matters for a tenancy: a relevant reference and a cappe
 
 ## An AI assistant acting within limits
 
-Later, Alice lets an AI assistant handle routine dealings with her new council. She gives it a mandate credential that allows it to renew her residents' parking permit and pay the fee, up to £60 a year, and nothing else. When the assistant applies, the council checks that the mandate was issued by the resident who holds the permit and that the request falls within its limits. The council learns nothing it would not learn from Alice herself, and the assistant cannot use the mandate to vote or to see her other credentials. Alice can withdraw the mandate at any time.
+Later, Alice lets an AI assistant handle routine dealings with her new council. She gives it a mandate credential that allows it to renew her residents' parking permit and pay the fee, up to £60 a year, and nothing else. When the assistant applies, the council checks that the mandate was issued by the resident who holds the permit and that the request falls within its limits. The council learns nothing it would not learn from Alice herself, and the assistant cannot use the mandate to vote or to see her other credentials. Alice can withdraw the mandate before the council accepts the renewal. If it cannot [check whether the mandate still applies](../superintelligence-and-identity/agent-authority.md), the assistant can prepare the application and Alice can approve it directly.
 
 ## What the example shows
 

@@ -81,6 +81,7 @@
 * [Can a reputation still travel?](content/superintelligence-and-identity/portable-reputation.md)
 * [What do separate proofs reveal together?](content/superintelligence-and-identity/inference-across-services.md)
 * [What if the wrong person is turned away?](content/superintelligence-and-identity/wrongful-exclusion.md)
+* [What would P = NP change about control of identity?](content/superintelligence-and-identity/p-versus-np-and-control-of-identity.md)
 
 ## Adoption and evaluation
 

@@ -19,7 +19,7 @@ Many decisions depend not only on who someone is but on the capacity in which th
 | A cooperative member voting             | Current member with voting rights                      | A membership credential from the cooperative                                  | While membership and voting rights last               |
 | A worker showing a licence              | Licensed practitioner                                  | A credential from the licensing body                                          | Until the licence expires or is withdrawn             |
 
-In each case the person proves their capacity rather than their whole identity, and the limits of their authority travel with the credential. The same applies to AI agents acting for people. A mandate credential signed by the person states what the agent may do, up to what amount and until when, so a council or a supplier can accept the agent without accepting anonymous bots, as [bots, AI agents and proof of human participation](../identity-in-the-digital-era/bots-ai-agents-and-proof-of-human-participation.md) discusses.
+Each person needs to show the capacity in which they act and its limits. A [mandate for an AI agent](../identity-in-the-digital-era/bots-ai-agents-and-proof-of-human-participation.md) can name the person responsible, the actions allowed, the spending limit and the expiry date. Before accepting an order, a supplier needs to check who granted the mandate and whether they withdrew it. A signature on the original mandate alone leaves the second question open.
 
 ## Land and ownership
 
@@ -29,7 +29,7 @@ Showing who really owns the companies that hold land is a related problem. Regis
 
 ## Organisations and membership
 
-[Contributionism](https://docs.contributionism.io) lets organisations choose their own voting systems and governance, with rights earned through contribution that end after an agreed period. A cooperative or Contributionist organisation can issue membership and voting credentials stating the rights held and when they end, so that members can vote without revealing more than their current right to do so. Spending an organisation's money is a common case. Several people often sign together, each within a limit, and an audit months later must know who held authority on the day. Credentials with start and end dates, and signatures that record which credential was used, let a reviewer check that each payment was approved by people whose authority was current that day.
+[Contributionism](https://docs.contributionism.io) lets organisations choose their own voting systems and governance, with rights earned through contribution that end after an agreed period. A cooperative or Contributionist organisation can issue membership and voting credentials stating the rights held and when they end, so that members can vote without revealing more than their current right to do so. Spending an organisation's money is a common case. Several people often sign together, each within a limit, and an audit months later must know who held authority on the day. Compare the recorded approvals with the roles, limits and withdrawals in force that day. If all approvals depend on the same disputed service, check the governing decision independently and let the organisation [stop new commitments](../superintelligence-and-identity/agent-authority.md) while earlier ones are reviewed.
 
 ## Work, housing and qualifications
 
@@ -37,6 +37,6 @@ Right-to-work checks, professional licences, degrees and references are checked 
 
 ## Withdrawing authority
 
-Authority needs to end cleanly when a director resigns, a power of attorney is revoked or a licence is withdrawn. Credentials with expiry dates and published revocation lists let anyone relying on them check that authority is still current, which paper documents often cannot show.
+Authority needs to end cleanly when a director resigns, a power of attorney is revoked or a licence is withdrawn. Check the expiry date and whether the issuer has withdrawn the credential. If the issuer's records are themselves disputed, consult an independent record of the decision, such as the minutes held by the members who elected the director.
 
 When an officer leaves, identify pending orders and notify counterparties when [delegated authority ends](../superintelligence-and-identity/agent-authority.md). Reissue permissions only after the incoming officer accepts responsibility.

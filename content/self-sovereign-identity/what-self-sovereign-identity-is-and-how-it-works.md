@@ -28,11 +28,13 @@ What it does mean is that the person, not an intermediary, decides when to prese
 
 The verifier checks the council's signature using the council's public key, published in a registry the verifier trusts. If the council has revoked the credential, perhaps because Alice has moved away, the verifier can check a revocation list without telling the council which credential it is checking.
 
+This assumes the issuer, its register and the checking method remain trustworthy. If [P = NP undermined that assumption for years](../superintelligence-and-identity/p-versus-np-and-control-of-identity.md), Alice might need evidence she could take to a housing officer and challenge privately. Moving the same credential to a different wallet would leave the problem intact.
+
 ## The parts
 
 * **Wallets** store credentials and keys and let the holder present them. A wallet can be an app, a smart card or, for people who need help, an account held by a trusted intermediary.
 * **Verifiable credentials** are a standard format for signed claims. The World Wide Web Consortium, the main standards body for the web, published version 2.0 of its Verifiable Credentials Data Model as a Recommendation in 2025.
-* **Decentralised identifiers** are identifiers that a person or organisation controls without a central registry, also standardised by the World Wide Web Consortium. Issuers often publish one. Holders can use a different one with each verifier so that their activity is not linked.
+* **Decentralised identifiers** are identifiers that a person or organisation controls without a central registry, also standardised by the World Wide Web Consortium. Issuers often publish one. A different identifier for each verifier makes it harder to link visits. The same unusual details in two records can still identify the holder, as the [W3C privacy guidance](https://www.w3.org/TR/vc-data-model-2.0/#privacy-considerations) explains.
 * **Registries** publish issuers' public keys, their accreditation and their revocation lists. A registry can be run by a government, a professional body or a network, or held on a public ledger.
 
 ## Three kinds of issuer
@@ -43,4 +45,4 @@ The verifier checks the council's signature using the council's public key, publ
 
 ## Only as good as the check behind it
 
-A credential is only as trustworthy as whoever checked the facts behind it. A forged tenancy agreement accepted by a careless council produces a perfectly valid residency credential for someone who does not live there. Cryptography protects a credential from being altered, but does nothing about a false fact entered at the start. That is why issuers need to be accountable, as [who governs the identity system?](../rights-risks-and-safeguards/who-governs-the-identity-system.md) discusses, and why verifiers should accept credentials only from issuers whose checks they trust.
+A credential is only as trustworthy as whoever checked the facts behind it. A forged tenancy agreement accepted by a careless council produces a perfectly valid residency credential for someone who does not live there. When the checks are reliable, a signature can help reveal changes made after issue. A verifier still has to judge the original claim. The [W3C credential standard, section 1.1](https://www.w3.org/TR/vc-data-model-2.0/) distinguishes checking a credential from deciding whether to rely on the claim. If the usual check itself is in doubt, provide [another way to establish the fact in time](recovery-expiry-revocation-and-correction.md). That is why issuers need to be accountable, as [who governs the identity system?](../rights-risks-and-safeguards/who-governs-the-identity-system.md) discusses, and why verifiers should accept credentials only from issuers whose checks they trust.

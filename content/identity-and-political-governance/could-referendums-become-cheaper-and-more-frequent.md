@@ -20,7 +20,7 @@ The same credential can support both, but the second costs much more to run safe
 | Cost                  | What it covers                                                   | Could a reusable credential reduce it?                                  |
 | --------------------- | ---------------------------------------------------------------- | ----------------------------------------------------------------------- |
 | Registration          | Keeping the register up to date and processing applications      | Partly, because credentials draw on records the council already keeps   |
-| Eligibility checks    | Checking voters at polling stations and postal vote applications | Largely, because a credential proves eligibility online                 |
+| Eligibility checks    | Checking voters at polling stations and postal vote applications | Where eligibility can be checked reliably across all routes                 |
 | Voter information     | Leaflets, mailings and publicity                                 | Partly, because digital delivery is cheaper, but not everyone is online |
 | Casting votes         | Polling stations, staff and postal ballots                       | Partly, but polling stations must remain                                |
 | Accessible voting     | Assistance, alternative formats and in-person help               | No, these costs remain and may grow                                     |
@@ -42,6 +42,12 @@ The result is sensitive to its assumptions:
 * **Credential reuse** matters most. If the credentials are used for one consultation a year, the set-up cost takes years to recover. If they also serve parking permits, library cards and regional votes, it is shared.
 * **Assisted participation.** If 40 per cent of residents need a paper or assisted route, each consultation costs £80,000 rather than £50,000.
 * **Disputed registrations** can add significant costs if many people are wrongly excluded.
+
+## What if credentials cannot be reused?
+
+Suppose [digital checks become unreliable for years](../superintelligence-and-identity/p-versus-np-and-control-of-identity.md) after two consultations. The council has spent £400,000 including set-up costs. Two postal consultations would have cost £300,000. If every further consultation must go by post, the council stays £100,000 behind even if it can end all spending on the digital service immediately.
+
+For the next decision, compare the costs still to come. Repeating the digital exercise to recover the original investment would lose more money if the council had to post the forms anyway. Where [staffed checks](../self-sovereign-identity/recovery-expiry-revocation-and-correction.md) allow some people to take part who otherwise could not, weigh the extra cost against that wider participation.
 
 [A worked pilot](../adoption-and-evaluation/a-worked-pilot.md) proposes measuring these costs in practice.
 

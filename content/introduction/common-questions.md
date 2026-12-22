@@ -24,7 +24,11 @@ It depends on how the system is built. In a well-designed system the issuer sign
 
 ## Does a wallet prove I am one person?
 
-No. A wallet signature proves control of a key. One person can hold many wallets, and one wallet can be shared or sold. Showing that a wallet belongs to a unique person needs separate evidence. See [wallets, pseudonyms and a defensible identity](../identity-and-web3-networks/wallets-pseudonyms-and-a-defensible-identity.md).
+No. When the checks are reliable, a signature can show that a key was used. A service might hold that key for someone else. One person can hold many wallets, and one wallet can be shared or sold. Showing that a wallet belongs to a unique person needs separate evidence. See [wallets, pseudonyms and a defensible identity](../identity-and-web3-networks/wallets-pseudonyms-and-a-defensible-identity.md).
+
+## If P = NP, would everyone have to use one national identity service?
+
+A proof alone would settle little about the services people could rely on. If digital checks became unreliable, a council could hear independent evidence of residence and issue a finding people carry between offices. A single national service might save staff time, but could also follow people from one service to another. [Alice's application after moving home](../superintelligence-and-identity/p-versus-np-and-control-of-identity.md) shows what local alternatives would cost.
 
 ## Who decides which credentials count?
 
@@ -40,7 +44,7 @@ A record should show who made each claim, so a false one can be traced and chall
 
 ## Would every Web3 network have to use one person, one vote?
 
-No. [Governance](https://governance.web3treasuries.org) favours voting power based on the tax people pay to a network, because people can leave a network easily and equal votes per account invite fake accounts. Tax-based voting power also avoids having to show that each account belongs to a distinct person, which nobody can yet do across a global network at reasonable cost. See [unique people and voting power in Web3](../identity-and-web3-networks/unique-people-and-voting-power-in-web3.md).
+No. [Governance](https://governance.web3treasuries.org) favours giving network taxpayers increasing influence over how the treasury spends their contributions, alongside a role for holders. A proportional share based on tax paid avoids giving a person more power for opening extra accounts. Reconsider the rule where payment records are disputed or people cannot take their assets elsewhere. See [unique people and voting power in Web3](../identity-and-web3-networks/unique-people-and-voting-power-in-web3.md).
 
 ## When superintelligence can imitate people, who needs to prove they are a person?
 

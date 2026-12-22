@@ -28,8 +28,8 @@ Christopher Allen's 2016 essay "The Path to Self-Sovereign Identity" described f
 
 * **Privacy.** Strongest in self-sovereign designs that present one fact without contacting the issuer, and weakest in federated systems where the provider sees every sign-in.
 * **Cost.** Federated logins are cheap for services. Central registers are expensive to build but cheap to reuse. Self-sovereign systems shift some cost to wallets and to issuers' infrastructure. Community vouching costs participants' time.
-* **Resilience.** Centralised and federated systems fail all at once when the authority or provider fails. Self-sovereign and vouching systems fail in smaller pieces.
-* **Inclusion.** Community vouching reaches people with no documents. Self-sovereign and federated systems exclude people without smartphones unless they keep non-digital routes.
+* **Resilience.** A central provider can interrupt every service that depends on it. Separate wallets and groups of people vouching for one another can keep working independently unless they all rely on [the same disputed evidence](../superintelligence-and-identity/p-versus-np-and-control-of-identity.md).
+* **Inclusion.** Community vouching can reach people without documents while excluding newcomers who know nobody. A staffed office can help people without devices if they can reach it in time.
 
 ## Combining models
 

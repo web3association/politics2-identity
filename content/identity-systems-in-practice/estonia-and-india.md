@@ -17,11 +17,13 @@ Two countries show what national digital identity can do at scale, and what can 
 | Main evidence    | Two decades of use, election statistics and independent security reviews |
 | Main limits      | Security concerns, and reliance on high public trust                     |
 
-Every Estonian resident has a digital identity, held on an ID card, a mobile ID or an app, and uses it for tax returns, prescriptions, signing contracts and voting. Internet voting began in the 2005 local elections. In the 2023 parliamentary election, more than half of all votes were cast online, the first time internet votes outnumbered paper ones.
+Residents of Estonia can use digital identity for tax returns, prescriptions and signing contracts, and eligible voters can use it to vote online. Internet voting began in the 2005 local elections. In the 2023 parliamentary election, more than half of all votes were cast online, the first time internet votes outnumbered paper ones.
 
-Voters can vote online as often as they like during the voting period, with only the last vote counted, and a paper vote cast in person cancels an online one. This is Estonia's main defence against coercion. In 2017 a flaw in the chip used in about 750,000 ID cards forced the government to update their security certificates. Independent researchers and international election observers have raised concerns about the transparency and security of internet voting, and Estonia has made changes in response. A study of the 2017 local elections found internet voting to be the cheapest channel per vote cast.
+[Estonia's election authorities](https://www.valimised.ee/en/internet-voting/more-about-i-voting/introduction-i-voting) count the last online vote unless the voter casts a paper ballot at a polling station, which takes priority. This is Estonia's main defence against coercion. Independent researchers and international election observers have raised concerns about the transparency and security of internet voting, and Estonia has made changes in response. A study of the 2017 local elections found internet voting to be the cheapest channel per vote cast.
 
-Lessons for a regional pilot: take-up depends on trust built over years and on many everyday uses; re-voting helps against coercion; and internet voting needs independent scrutiny and a paper alternative.
+In November 2017 Estonia suspended the digital certificates of 760,000 cards affected by a security risk. The [Information System Authority](https://ria.ee/en/news/majority-electronically-used-id-cards-were-renewed) reported that 494,000 affected cards had been renewed by the end of March 2018. The reported 95% renewal rate refers to affected cards used electronically. Physical cards remained valid as identity and travel documents until their expiry dates.
+
+The distinction matters for a regional pilot. Count the people who actually need an alternative before their next deadline. [Test reissue at that scale](../self-sovereign-identity/recovery-expiry-revocation-and-correction.md). Regular use can help people become familiar with a service. Re-voting can help against coercion, and internet voting still needs independent scrutiny and a paper alternative.
 
 ## India: Aadhaar at scale
 

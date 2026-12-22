@@ -19,7 +19,7 @@ Most checks ask for far more than they need. A bar that checks a driving licence
 * **Selective disclosure** lets the holder reveal some fields of a credential and hide others, while the verifier can still check the issuer's signature. Formats such as SD-JWT, and the international standard for mobile driving licences, ISO/IEC 18013-5, support this.
 * **Derived proofs** go further, proving a statement about a hidden value, such as an age threshold or an address within a boundary, without revealing the value itself.
 * **Zero-knowledge proofs** are a family of cryptographic techniques that prove a statement is true without revealing anything else. They can prove membership of a group without saying which member, or prove that a credential has not been revoked without saying which credential it is.
-* **Pseudonyms** let a holder present a different identifier to each verifier, so that two verifiers comparing notes cannot tell that they dealt with the same person.
+* **Pseudonyms** let a holder present a different identifier to each verifier. This removes one way of matching the records. A rare job title and the dates of service might still identify the holder.
 
 ## What the verifier still learns
 
@@ -39,3 +39,7 @@ The risk grows with each presentation. Someone who uses the same credential at a
 Many interactions need no identity at all, such as reading a council's plans, buying a newspaper or joining a public discussion. Others need only eligibility, such as a residents' consultation or an age-restricted purchase. Fewer need a known person, such as a tenancy, a contract or a payment that must be reported for tax.
 
 A simple rule follows: ask for the least identifying evidence that will do. Ask for nothing if possible, a pseudonym if continuity matters, eligibility if access is limited, and a legal identity only when the law or the risk requires it. [Privacy, surveillance and uses people did not agree to](../rights-risks-and-safeguards/privacy-and-surveillance.md) looks at what happens when verifiers ask for more.
+
+## What should a service ask for during a disruption?
+
+If the council cannot verify the usual proof of residence, asking everyone to upload an entire tenancy agreement would expose rents and household members. A housing office with independent records could confirm only eligibility for the district. Give people missing from those records a private hearing. Record the outcome and keep supporting details only as long as a challenge requires. If the housing office merely repeats the disputed check, its answer supplies no independent evidence.
