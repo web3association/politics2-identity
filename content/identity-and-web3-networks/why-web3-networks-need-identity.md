@@ -1,12 +1,10 @@
 ---
-description: >-
-  Fake accounts, trust between pseudonymous users, and why people need to own
-  the identity infrastructure they rely on.
+description: "Why a network can leave ordinary use open while checking particular claims."
 ---
 
 # Why Web3 networks need identity
 
-Web3 networks let anyone create an account, called a wallet, in seconds and at no cost. That openness is a strength, but it means a network cannot tell how many people it serves, or whether two wallets belong to the same person. Several of the problems Web3 networks face follow from that.
+On many open networks one person can control several addresses at little cost. A wallet can manage several of them. That openness is a strength, but it means a network cannot tell how many people it serves, or whether two wallets belong to the same person. Several of the problems Web3 networks face follow from that.
 
 ## Sybil attacks and concentrated influence
 
@@ -18,6 +16,12 @@ Many Web3 users prefer not to reveal their legal identity, for privacy or for sa
 
 ## Owning the infrastructure people depend on
 
-If Web3 networks rely on a few centralised identity providers, such as platforms, exchanges or verification firms, those providers can exclude people, track them or be pressured by governments to do either. The point of decentralised networks is that no single party can switch someone off, and the same should apply to the identity those networks depend on.
+If Web3 networks rely on a few centralised identity providers, such as platforms, exchanges or verification firms, those providers can exclude people, track them or be pressured by governments to do either. If one company can suspend every route to participation, distributing control of the network's computers still leaves that company in a position to exclude people.
 
 Open standards, credentials people hold themselves and several issuers can limit that power. Check whether the issuers all rely on the same evidence and whether people could [establish a claim independently](../superintelligence-and-identity/p-versus-np-and-control-of-identity.md) if it became unreliable.
+
+## Keep the check at the point where it matters
+
+A contributor can publish a proposal and answer questions under a pseudonym. The treasury wants to give each new contributor one training grant. It can restrict checks to applicants and to that round. A rejected applicant should still be able to publish work and challenge the refusal.
+
+Compare a different rule. Pay for independently accepted tasks, with a fixed total budget and no per-person allowance. One person doing three useful jobs may properly receive three payments. The difficult question becomes who accepts work, whether it was already paid for and whether the reviewer has a conflict. A demand for every reader to prove uniqueness would answer none of those questions.

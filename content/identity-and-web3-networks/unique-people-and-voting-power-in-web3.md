@@ -18,7 +18,7 @@ What is the vote deciding? In a voluntary budget, a vote weighted by tax paid ca
 ## Designs that would need checks for unique people
 
 * **A minimum voice for every user.** Some decisions, such as those affecting individual users' rights, could give every person a minimum voice alongside voting power based on tax paid, but only if people can be told apart.
-* **Quadratic formulas.** Quadratic voting and quadratic funding give more weight to many small contributions than to a few large ones. They only work if participants are distinct people, because otherwise one person can split their holdings across many wallets.
+* **Quadratic formulas.** Quadratic voting and quadratic funding give more weight to many small contributions than to a few large ones. Where these rules give each person a separate allowance or reward support from distinct people, the system must establish that distinction. Otherwise splitting one contribution can change the result.
 * **Spotting one person posing as many delegates.** Delegates who appear independent may be the same person.
 * **Networks that become hard to avoid.** If a network becomes essential infrastructure that people cannot practically leave, the argument shifts towards giving users, not only payers, a guaranteed voice.
 
@@ -40,3 +40,9 @@ Keep the evidence of earlier tax payments separate from the dispute over current
 ## Where the network does need to count people
 
 A project can require [one claim per eligible person](../superintelligence-and-identity/proof-of-personhood.md) for a specific distribution while leaving general network use open. Correct errors in the source register first. Network-wide proof raises separate questions of cost, feasibility and privacy.
+
+## What does dividing a payment change?
+
+Suppose every £1 of recorded contribution gives one unit of weight. One £100 payment and four £25 payments each give 100 units. Add a five-unit allowance per account and the totals become 105 and 120. If the purpose is to give every member a minimum voice, allocate that allowance once per eligible member and decide how to hear claims from people without conventional documents.
+
+A custodian complicates the reverse case. One £100 payment may represent four clients. Letting the custodian exercise all 100 units might give it power its clients never granted. Check the instructions, reconcile the four shares with the same payment and prevent a second claim by the custodian. If that cannot be established, settle the disputed authority before treating the resulting vote as conclusive.

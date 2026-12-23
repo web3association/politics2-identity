@@ -1,38 +1,39 @@
 ---
-description: Five models tested on the same five tasks, and how they can be combined.
+description: "When a register, shared sign-in, a credential or a witness best serves the same person."
 ---
 
 # Identity models compared
 
-Christopher Allen's 2016 essay "The Path to Self-Sovereign Identity" described four stages in the development of online identity: centralised, federated, user-centric and self-sovereign. Community vouching runs alongside all of them. Comparing the five on the same everyday tasks shows where each works and where it fails.
+Suppose a district has a register, a staffed office and three independent libraries. A resident may borrow from any library free of charge. Each branch needs to know whether it can lend a book, where to send a reminder and which loans remain outstanding. Should the district issue a new credential?
 
-## The five models
+## Five traditions, several independent choices
 
-* **Centralised.** One authority issues and keeps the record, such as a civil register or a single website's accounts.
-* **Federated.** A provider vouches for a person to many services, such as a platform or government login.
-* **User-centric.** People manage how their identity is shared across services, through standards that let them choose a provider and approve what is passed on. OpenID was an early example.
-* **Self-sovereign.** People hold credentials from many issuers and present them directly to verifiers, without an intermediary.
-* **Community vouching.** People who know someone attest to facts about them.
+[Christopher Allen's account](https://github.com/WebOfTrustInfo/self-sovereign-identity/blob/master/ThePathToSelf-SovereignIdentity.md) describes centralised identity, federation, user-centric systems and self-sovereign identity. Community vouching can accompany all four.
 
-## Five tasks
+A central register answers who maintains a record. Federation answers whose checks another service accepts. User-centric designs give the person a say in the choice of provider and information released. Self-sovereign designs let the person carry evidence and choose when to present it. A witness can supply the evidence behind any of them. A witness and a wallet can therefore be parts of the same solution.
 
-| Task               | Centralised                          | Federated                                        | User-centric                            | Self-sovereign                                     | Community vouching                   |
-| ------------------ | ------------------------------------ | ------------------------------------------------ | --------------------------------------- | -------------------------------------------------- | ------------------------------------ |
-| Enrol              | At the authority's office or website | Once, with the provider                          | Once, with a chosen provider            | Once with each issuer                              | Through people who know you          |
-| Prove one fact     | Often reveals the whole record       | The provider passes on what the service asks for | The person approves what is passed on   | Present only that fact, possibly as a proof        | Depends on what the attesters signed |
-| Change provider    | Usually impossible                   | Lose access to linked services                   | Possible in principle, hard in practice | Credentials move with the wallet                   | Attestations stay with the person    |
-| Recover access     | Go back to the authority             | The provider's recovery process                  | The provider's recovery process         | Issuers reissue, and social recovery restores keys | Ask attesters to vouch again         |
-| Challenge an error | Complain to the authority            | Complain to the provider                         | Complain to the provider                | Ask the issuer to correct and reissue              | Ask the community to review          |
+## Give each library the same choices
 
-## Compared on what matters
+Assume the same rule on residence, budget for staff, right to challenge mistakes and requirement to serve people without a phone.
 
-* **Privacy.** Strongest in self-sovereign designs that present one fact without contacting the issuer, and weakest in federated systems where the provider sees every sign-in.
-* **Cost.** Federated logins are cheap for services. Central registers are expensive to build but cheap to reuse. Self-sovereign systems shift some cost to wallets and to issuers' infrastructure. Community vouching costs participants' time.
-* **Resilience.** A central provider can interrupt every service that depends on it. Separate wallets and groups of people vouching for one another can keep working independently unless they all rely on [the same disputed evidence](../superintelligence-and-identity/p-versus-np-and-control-of-identity.md).
-* **Inclusion.** Community vouching can reach people without documents while excluding newcomers who know nobody. A staffed office can help people without devices if they can reach it in time.
+| Arrangement | What it could save | What could still go wrong |
+| --- | --- | --- |
+| Keep local cards and allow a clerk to inspect a letter | Little new equipment or training | A reader must repeat the check at three branches. Copies can reveal rent and household details. |
+| Ask the council for a yes or no | A current answer and one place to correct errors | The council could learn which library a person visits. An outage affects every branch. |
+| Let several providers confirm residence | A reader can use an existing account and choose who helps with recovery | Providers may consult the same register or share an operator. A switch can lose the connection to outstanding loans. |
+| Give the reader a dated card or digital credential | Repeat checks need no contact with the council if branches can rely on the dated finding | A recent move may go unnoticed. The reader needs reissue and a way to change wallet. |
+| Accept a housing worker's statement | A person missing from the register has a route in | Requiring a sponsor can exclude newcomers or expose a confidential address. |
 
-## Combining models
+A sixth option is to change the rule. If lending a book costs little and visitors already use the reading rooms, compare allowing everyone to borrow one inexpensive book. Record only how to return it. The case weakens if losses leave residents unable to borrow or the authority has a duty to restrict the subsidy. No new proof system can decide that question for the district.
 
-No country or network needs to choose one model, and the most promising arrangements combine them. A council keeps its register, a centralised record, and issues residency credentials that residents hold themselves. A newcomer with no documents is vouched for by a support worker and two neighbours before receiving the same credential. A resident who prefers can still sign in to council services with a government login.
+## When does each approach fit?
 
-Europe's digital identity wallets, described in [credential wallets](../identity-systems-in-practice/credential-wallets.md), follow a similar pattern: governments issue core credentials, people hold them in wallets, and other issuers add their own.
+For a single library serving residents once a year, start with a local card and a clerk who can inspect evidence without retaining a copy. If three branches repeat the same work, compare a card accepted by all three with a reusable digital proof. Where a dated finding is sufficient and reading choices are sensitive, favour a presentation that works without telling the council which library is involved. Each library can keep its own loan record.
+
+If eligibility changes daily and a mistaken decision is expensive, a current confirmation can be worth the extra disclosure. Restrict the response to eligibility. Compare [privacy protections in federation](centralised-and-federated-identity.md) with a short-lived credential. Include the cost of renewing it and the chance of losing access while waiting.
+
+## Change one part at a time
+
+First allow an independent housing worker to confirm residence. If that resolves most exclusions, keep the improvement whichever system wins. Next reuse an existing paper card. If it removes the repeat check, a digital wallet still has to justify its introduction through a further benefit such as remote access or revealing fewer details. Finally, remove the shared sign-in service for a day. Can every branch accept returns, preserve reservations and recognise readers who have already qualified?
+
+An arrangement that combines several methods costs more to support and creates more opportunities for inconsistent decisions. Keep a common rule for the fact, date and appeal. Test the [loss of an issuer as well as a provider](../rights-risks-and-safeguards/who-governs-the-identity-system.md) and compare [the full costs of changing systems](../identity-and-political-governance/could-referendums-become-cheaper-and-more-frequent.md).

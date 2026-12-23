@@ -6,7 +6,7 @@ description: >-
 
 # Direct voting and delegating voting power
 
-Nobody can follow every decision. Delegation lets people vote directly on what they care about and pass the rest to someone they trust. Identity checks help establish who may delegate. The election authority still has to decide which instruction counts when two arrive for the same voter.
+Following every decision takes time. Delegation lets people vote directly on what they care about and pass the rest to someone they trust. Identity checks help establish who may delegate. The election authority still has to decide which instruction counts when two arrive for the same voter.
 
 ## Alice's choices
 
@@ -23,7 +23,7 @@ Alice votes on the park herself, because she walks past the car park every day a
 
 ## What identity adds
 
-* **Verifying a delegate's mandate.** Require a way to check each delegate's weight without identifying the people who chose them. A change in a small group's total can reveal who withdrew.
+* **Verifying a delegate's mandate.** Require a way to check each delegate's weight without identifying the people who chose them. A change in a small group's total can reveal who withdrew. Compare delayed or grouped publication with private inspection by independent observers.
 * **Preventing double counting.** If Alice votes directly, her own vote must replace the delegate's use of it. A [code unique to the decision](../self-sovereign-identity/counting-each-person-once.md) could identify a duplicate. Separate rules decide which instruction prevails, including if Alice withdrew the delegation at a polling station.
 * **Duration.** A delegation can carry an end date, so it lapses unless renewed. That protects people who forget they gave one.
 * **Known, accountable delegates.** A delegate's voting record can be public even when the people delegating to them are not, so voters can judge whether to keep delegating.
@@ -38,12 +38,14 @@ Compare one delegate per subject and direct voting with the same private assista
 
 ## Concentration and accountability
 
-Delegation tends to concentrate. Studies of LiquidFeedback, a platform Germany's Pirate Party used for delegated voting, found that a small number of super-voters came to hold large shares of the delegated votes. Concentration is not always bad, because trusted experts may earn it, but it needs to be visible and reversible.
+A delegate can acquire the power to change many results while seldom using it. [Kling and colleagues' study of LiquidFeedback](https://arxiv.org/abs/1503.07723), used by Germany's Pirate Party, found that some participants held large numbers of delegated votes. They often agreed with the majority. The observed voting pattern tempers the claim that they routinely overruled other members. It leaves open what might happen in a close contest involving the delegates' own interests.
+
+Measure concentration, how often the delegated weights changed the recorded outcome and whether people could withdraw privately before the next vote. Recounting without the weights holds everyone else's choices fixed. In a system without delegation some participants might instead have voted directly.
 
 Several safeguards can limit that power.
 
 * Let observers check the full count and publish weights in a form that keeps each change private.
-* Cap the share any one delegate may hold.
+* Consider a cap. Explain what happens to any excess, and whether a group of nominally separate delegates could act together.
 * Require regular renewal.
 * Offer [withdrawal by an independent route](../superintelligence-and-identity/agent-authority.md) before the deadline.
 

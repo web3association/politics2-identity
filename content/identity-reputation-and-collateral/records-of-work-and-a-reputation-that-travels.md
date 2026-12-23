@@ -1,7 +1,5 @@
 ---
-description: >-
-  What logs, sign-offs, reviews and attestations can each show, how they get
-  distorted, and what someone can take elsewhere.
+description: "What work logs, reviews and independent evidence of delivery can each establish."
 ---
 
 # Records of work and a reputation that travels
@@ -10,7 +8,7 @@ A record of work is valuable to the person who did it and to the organisations t
 
 ## Building the record
 
-A useful record is built in layers. For someone overseeing AI agents, it might include:
+A useful record is built in layers. For someone overseeing agents using superintelligence, it might include:
 
 1. **Automatically recorded work**, such as the actions agents took under the person's mandate and the outputs they produced.
 2. **Decisions and sign-offs**, such as instructions given, payments approved and work sent back, each signed with the person's role credential.
@@ -18,7 +16,7 @@ A useful record is built in layers. For someone overseeing AI agents, it might i
 4. **Peer attestations**, in which colleagues confirm work they have seen and checked.
 5. **Reviews by members or clients**, who check the records and attestations, sometimes looking back over longer periods to judge impact.
 
-Credentials make each layer checkable. Systems can issue automatic records as credentials, and attestations are signed by people who hold role credentials of their own.
+Keep the issuer and date of each statement. A log can establish that a service sent an order while leaving open which person chose it. A witness who saw Alice intervene supplies different evidence.
 
 ## What each kind of evidence can show
 
@@ -50,9 +48,15 @@ A record of work is evidence of particular experience, not a complete or permane
 
 Newcomers have no record, and systems that rely on reputation can shut them out. Routes in include:
 
-* small, well-defined tasks open to anyone, with automatic records of completion;
-* mentoring, where an experienced person reviews a newcomer's work and attests to it;
-* shadowing, where a newcomer oversees agents alongside someone already appointed and records the work on their own profile;
-* credentials from elsewhere, such as qualifications or work in other communities.
+* Small, well-defined tasks open to anyone, with automatic records of completion.
+* Mentoring, where an experienced person reviews a newcomer's work and attests to it.
+* Shadowing, where a newcomer oversees agents alongside someone already appointed and records the work on their own profile.
+* Credentials from elsewhere, such as qualifications or work in other communities.
 
 A record of [supervised work](../superintelligence-and-identity/portable-reputation.md) should say who checked the result and what the customer accepted. Give the contributor a way to challenge an inaccurate attribution.
+
+## How complete is the record?
+
+A customer sees ten successful repairs. If the cooperative commissioned twelve, that is ten successes out of twelve. If Alice selected ten from fifty, the same evidence supports a much narrower claim. Ask for a defined period, an independently chosen sample or a paid trial before inferring a rate. The customer may need an aggregate count of outcomes, with no reason to see the names or addresses of tenants.
+
+Record whose tools did the work, who checked it and which decisions required intervention. Compare [Mina's training and claim for payment](what-travels-between-communities.md) with [a supplier's evidence of supervising automated work](../superintelligence-and-identity/portable-reputation.md).

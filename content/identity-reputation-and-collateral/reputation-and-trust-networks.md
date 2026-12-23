@@ -26,15 +26,21 @@ Systems that rely on reputation disadvantage people without one. Newcomers can e
 
 ## Challenging a false account
 
-A false negative review or a malicious attestation can damage someone unfairly. Safeguards include:
+A false negative review or a malicious attestation can damage someone unfairly. Four protections matter.
 
-* every claim showing its author, so that it can be traced;
-* the person concerned being able to see claims about them and respond;
-* an independent process that removes claims shown to be false and penalises their authors;
-* older claims carrying less weight, or expiring.
+* An accountable reviewer able to trace a claim to its source while protecting witnesses where needed.
+* The person concerned being able to see claims about them and respond.
+* An independent review that corrects false statements, distinguishes error from deliberate deception and hears both sides.
+* Older claims carrying less weight, or expiring.
 
 ## Specific to each community, not one global score
 
 A person can be trusted as a plumber and distrusted as a driver. Reputation is most useful when it stays tied to the community and the kind of dealing it came from. Combining everything into one global score invites the problems described in [accountability without a social credit system](accountability-without-a-social-credit-system.md), where a mistake in one part of life follows a person into every other.
 
 A circle of mutual endorsements can arise among genuine colleagues or synthetic accounts. Ask [which outcomes an independent customer can verify](../superintelligence-and-identity/portable-reputation.md) before relying on the references.
+
+## Does trust pass through a friend?
+
+Nadia trusts Jo to assess electrical work. Jo trusts Ren to repay a loan. Neither fact establishes that Ren can wire a building. Even two references about wiring may rest on the same supervisor's report. Ask what each person saw independently. Where a referee has a financial stake in a recommendation, disclose it.
+
+Give someone who cannot ask a former supervisor safely a choice of a practical assessment, evidence of delivery or a different witness. A requirement to produce every earlier supervisor's opinion would let a single hostile employer block a move.

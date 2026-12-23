@@ -17,6 +17,8 @@ She withdraws at 09.00. The service acknowledges at 09.01. An £80 debit appears
 | 08.55 | The order preceded withdrawal. Check the item, amount and cancellation terms. |
 | 09.03 | The service accepted a new commitment after withdrawal. Stop settlement if possible and open a dispute. |
 
+In the first history, if the £80 order was accepted within the terms, a second £10 order would still exceed Alice's authority. She allowed a single purchase. The £20 difference is unused headroom on that purchase.
+
 The shop needs evidence of the permitted purchase, limit, validity and current status. It has little use for Alice's browsing history. Give her a receipt identifying the instruction version, amount, counterparty, commitment time and service responsible. Keep acknowledgement and settlement times separate.
 
 ## Can two services share one limit?
@@ -40,3 +42,9 @@ An impostor might try to block Alice's genuine orders. Make a protective hold na
 ## What if reliable withdrawals remain impossible?
 
 Let the agent compare prices and prepare a basket. Ask Alice to confirm the final order directly at a staffed collection point if that works for her. Offer an accessible way to buy essentials if travelling would defeat the point of the service. A [newly issued identity credential](p-versus-np-and-control-of-identity.md) could help the shop recognise Alice while leaving it unable to tell which orders she cancelled. Restore unattended purchases only when suppliers can act on a withdrawal before the next commitment.
+
+## Who can check the service afterwards?
+
+A service might show Alice only the orders it completed and leave out five it attempted after withdrawal. Compare the instruction and withdrawal receipts with the supplier's acceptance record and any refusal. Keep an account of failed attempts where it helps resolve a dispute, with a retention period and access limited to those who need it. The supplier should also be able to challenge an inaccurate account.
+
+For a cooperative, trace each step back to [the appointment in force at the time](../identity-reputation-and-collateral/a-credential-for-a-role-and-its-term.md). A person approving a budget, a service choosing a supplier and a shop accepting an order may each bear responsibility for a different part. The [ordinary rules for representatives](../wider-uses-of-identity/giving-and-withdrawing-authority.md) still apply when a service can act faster than a person can check each instruction.

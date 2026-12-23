@@ -12,9 +12,9 @@ Credentials change. People lose phones, move house, finish terms of office and f
 
 | Situation                                             | Who makes the change                               | What happens to the old credential                             | How the holder can challenge it                                |
 | ----------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------- |
-| Alice loses her phone                                 | The council reissues after checking her again      | Revoked, so whoever finds the phone cannot use it              | Ask for an in-person check if the online route fails           |
+| Alice loses her phone                                 | The council reissues after checking her again      | Revoked. Services must receive or check the change before relying on the old one              | Ask for an in-person check if the online route fails           |
 | Alice moves to another region                         | Her new council issues a new credential            | It expires, or the old council revokes it                      | Show evidence of the moving date if two votes overlap          |
-| Alice's year overseeing the cooperative's agents ends | Nobody, because the credential states its end date | It still proves she held the role, but no longer grants access | Ask the cooperative to correct the dates if they are wrong     |
+| Alice's year overseeing the cooperative's agents ends | Nobody, because the credential states its end date | Keep a record of the actual term and end every dependent permission | Ask the cooperative to correct the dates if they are wrong     |
 | The council records the wrong address                 | The council corrects it and reissues               | Revoked and replaced                                           | Ask for review by someone independent of the original decision |
 
 ## Recovering access
@@ -32,17 +32,17 @@ Recovery creates a risk. If a lost credential can be replaced, a dishonest perso
 
 ## Expiry and revocation
 
-* **Expiry** suits facts that change predictably, such as a term of office, a period of residence or an age band. A credential that states its end date needs no further action.
+* **Expiry** suits facts that change predictably, such as a term of office, a period of residence or an age band. A service that checks the date can refuse new uses after it. Check separately for sessions and delegated powers left open.
 * **Revocation** suits facts that change unpredictably, such as a credential issued in error, a stolen key or a withdrawn licence. Verifiers check a published revocation list, ideally in a way that does not tell the issuer which credential they are checking.
 
 Expiry is gentler, because the holder knows in advance. Revocation needs safeguards: notice to the holder, reasons, and a way to challenge a revocation that was itself a mistake.
 
 ## When losing a credential would cost a right
 
-Some losses matter more than others. Losing a library card is an inconvenience. Losing a residency credential the day before a vote, or the credential needed to collect a monthly benefit payment, can cost someone a right they cannot get back. For those cases:
+Some losses matter more than others. Losing a library card is an inconvenience. Losing a residency credential the day before a vote, or the credential needed to collect a monthly benefit payment, can cost someone a right they cannot get back. Plan the alternative before relying on the credential.
 
 * **Offline and assisted routes** must stay open, such as voting in person after a check against the register.
-* **Reissue times** should be shorter than the deadlines for the decisions that depend on them.
+* **Reissue times** must leave enough time after a loss to use the replacement. A one-day service still fails someone with an hour left.
 * **Temporary credentials** can be issued on the spot after an in-person check, valid for a short time.
 
 [Exclusion, fraud and coercion in practice](../rights-risks-and-safeguards/exclusion-fraud-and-coercion-in-practice.md) follows these situations through for four people.
@@ -58,3 +58,9 @@ Take a council with 600 affected residents and three days before a vote. At 100 
 Accept provisional claims through a staffed office or outreach team. Use other evidence of residence and provide an appeal outside the issuing office. Check whether an earlier vote or payment was already accepted without recording how anyone voted. If the participation record itself is unreliable, refer the affected decision to its independent authority under the published rules. Reissuing a card alone cannot establish whether a person already voted.
 
 [Estonia's experience](../identity-systems-in-practice/estonia-and-india.md) illustrates why a suspended digital certificate need not end the usefulness of a physical document. Rehearse the harder case too, where both routes depend on the same disputed register.
+
+## A replacement in an unsafe household
+
+If the person pressuring Alice controls the family phone, sending a routine alert to that phone may expose her attempt to leave. Offer private contact at a staffed desk or through an independent support service. Agree where notices can go before issuing them. Check shared devices, recovery contacts and permissions already granted. A helper who can restore access should gain no standing authority over the account.
+
+Equally, a false report of coercion could be used to block a genuine holder. Limit an emergency hold to the disputed powers, keep essential services available and arrange prompt independent review. Test both an attempt to take over the account and a genuine holder who cannot return to the old address.

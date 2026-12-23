@@ -1,33 +1,25 @@
 ---
-description: >-
-  What an age-restricted service, a human-only discussion and a forum open to
-  authorised AI agents each need to verify.
+description: "What age, authorship and accountability checks can establish in an online community."
 ---
 
 # Online communities, age checks and human-only spaces
 
-Online spaces make different demands. Some need to know a user's age, some want only human participants, and some are happy to include AI agents provided someone is accountable for them. Each should ask only for what it needs, and keep as little as possible afterwards.
+An age-restricted service, a discussion among residents and a forum for authorised representatives need different evidence. Start with the harm the rule is meant to prevent.
 
-## Three spaces compared
+## When is age enough?
 
-| Space                                    | What it needs to verify                                              | What it should keep afterwards                                                          |
-| ---------------------------------------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| An age-restricted service                | That the user is over a threshold age                                | A record that the check was passed, not the date of birth or the document               |
-| A discussion limited to humans           | That each participant is human, and perhaps holds only one account   | A code that blocks repeat accounts, not who the person is                               |
-| A forum that allows authorised AI agents | That each agent acts for an accountable person, within stated limits | The agent's credential, with the accountable person's identity available only if needed |
+[Ofcom's guidance on age checks](https://www.ofcom.org.uk/online-safety/protecting-children/age-checks-to-protect-children-online) describes UK requirements and methods for services in scope. Check which duties apply to the service. Even where an effective check is needed, a site may have no reason to learn a visitor's name, address or date of birth.
 
-## Age checks that reveal only age
+Compare a threshold statement from a trusted provider, a document inspected by a separate service and an estimate of age. A dated statement can be reused but needs a way to establish it belongs to the person presenting it. Document checks can exclude people without accepted papers. An estimate can be wrong, especially near a threshold. Provide an alternative method and review before making a refusal final. Check who sees the visit, what evidence is kept and whether repeated checks can be linked. [Proving one fact](../self-sovereign-identity/proving-one-fact-while-disclosing-less.md) explains what a threshold statement reveals.
 
-Laws in several countries now require platforms to check users' ages for some content. In the United Kingdom, the Online Safety Act 2023 requires highly effective age checks for pornography and some other harmful material, with those duties in force from 2025. Many current methods involve uploading a document or a face scan to a third party. A credential can prove that someone is over 18 without revealing anything else, as [proving one fact while disclosing less](../self-sovereign-identity/proving-one-fact-while-disclosing-less.md) explains, and the European Union has piloted an age-verification app built on the same approach as its digital identity wallets.
+## What does a human-only discussion promise?
 
-## Human-only spaces
+A valid member can instruct a program to write every post. A second member may use the same program to translate their own words. A rule allowing one account per member distinguishes neither case. A rule forbidding assistance could exclude someone using a speech aid.
 
-Communities flooded by bots and AI-generated content may want spaces where only humans post. A credential from a register the community trusts, such as a residency or membership credential, and a code unique to the community can show that each account belongs to a distinct person without revealing who. Such spaces should state their rules openly and offer a route for people who cannot obtain a credential.
+If the aim is to stop flooding, try limits on repeated posts, a queue for new contributors, moderation and ways to appeal. If the aim is a conversation among people, offer facilitated sessions, declare permitted assistance and give participants a private way to dispute attribution. If the aim is a count of support, [verify only the relevant entitlement](../superintelligence-and-identity/proof-of-personhood.md). Compare what abuse remains with how many genuine contributors leave.
 
-## Spaces open to authorised agents
+## When representatives are welcome
 
-Some forums will welcome AI agents that summarise discussions, answer questions or act for their users. The safeguard is accountability: each agent carries a credential naming the person or organisation responsible for it, what it may do and when its authority expires. Agents that misbehave can be blocked, and the people responsible held to account.
+A forum can let an agent summarise documents or submit an agreed position for an association. Mark which role it performs, state who can change its instructions and let readers challenge a false attribution. Pause the disputed posting power without blocking unrelated members from responding. Preserve the original submission and the organisation's correction where readers might rely on it.
 
-## Less impersonation
-
-Verified credentials for public figures, officials and organisations make impersonation harder, because readers can check that a post really comes from the account it claims to. That benefit should not turn into a requirement that everyone uses their legal name. Pseudonymous participation remains valuable for privacy and safety.
+An official who speaks for a council has a particular reason to demonstrate authority. An anonymous resident questioning that statement can offer evidence for anyone to check. Requiring the same public identity from both can expose the resident while adding little to the quality of the discussion.

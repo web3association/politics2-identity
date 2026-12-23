@@ -13,19 +13,19 @@ Many decisions depend not only on who someone is but on the capacity in which th
 | Person                                  | Capacity                                               | Evidence of authority                                                         | How long it lasts                                     |
 | --------------------------------------- | ------------------------------------------------------ | ----------------------------------------------------------------------------- | ----------------------------------------------------- |
 | A landholder appealing a land valuation | Owner of the land, or authorised by the owner          | A credential from the land registry, or a signed authorisation from the owner | Until the land is sold or the authorisation withdrawn |
-| A representative acting for a company   | Director or authorised officer                         | A credential from the company register, or a board resolution                 | The term of office                                    |
+| A representative acting for a company   | Director or authorised officer                         | A credential from the company register, or a board resolution                 | Until the role or the relevant power ends                                    |
 | A taxpayer's agent                      | Acting for the taxpayer with the tax authority         | A signed authorisation from the taxpayer, registered with the authority       | Until withdrawn, or for a stated period               |
 | A carer acting for a relative           | Holder of a power of attorney, or appointed by a court | A credential from the body that registered the power                          | Until the power ends or is revoked                    |
 | A cooperative member voting             | Current member with voting rights                      | A membership credential from the cooperative                                  | While membership and voting rights last               |
 | A worker showing a licence              | Licensed practitioner                                  | A credential from the licensing body                                          | Until the licence expires or is withdrawn             |
 
-Each person needs to show the capacity in which they act and its limits. A [mandate for an AI agent](../identity-in-the-digital-era/bots-ai-agents-and-proof-of-human-participation.md) can name the person responsible, the actions allowed, the spending limit and the expiry date. Before accepting an order, a supplier needs to check who granted the mandate and whether they withdrew it. A signature on the original mandate alone leaves the second question open.
+Each person needs to show the capacity in which they act and its limits. A [mandate for a person or an automated agent](giving-and-withdrawing-authority.md) can name the person responsible, the actions allowed, the spending limit and the expiry date. Before accepting an order, a supplier needs to check who granted the mandate and whether they withdrew it. A signature on the original mandate alone leaves the second question open.
 
 ## Land and ownership
 
 [Land](https://land.economy2.org) proposes land value taxation, which depends on knowing who owns or controls each piece of land, and on fair valuation with a right of appeal. Credentials can show ownership, or authority to act for an owner, so that the right person receives the bill and can appeal.
 
-Showing who really owns the companies that hold land is a related problem. Registers of beneficial ownership exist in many countries but are often incomplete, and the United Kingdom has begun requiring company directors and people with significant control to verify their identity with Companies House.
+Showing who really owns the companies that hold land is a related problem. Registers of beneficial ownership exist in many countries but are often incomplete, and confirming the identity of a person named on a register leaves open whether someone else controls the decisions. In a disputed case examine who could direct the transaction and who actually did.
 
 ## Organisations and membership
 
@@ -33,7 +33,9 @@ Showing who really owns the companies that hold land is a related problem. Regis
 
 ## Work, housing and qualifications
 
-Right-to-work checks, professional licences, degrees and references are checked again and again. Credentials issued by the relevant bodies let a worker prove each fact to each employer without handing over copies of documents. The same applies to housing: a tenant can prove occupancy to a utility or a council with a credential from the landlord or the deposit scheme. Roles held for a term, such as overseeing an organisation's AI agents, are covered in [a credential for a role and its term](../identity-reputation-and-collateral/a-credential-for-a-role-and-its-term.md).
+A degree records an award. A licence can lapse. Permission to do a particular job can depend on the location, employer and date. A verifier should explain which question it has to answer, which records it must keep and whether a different route can establish the same fact. See [what travels between communities](../identity-reputation-and-collateral/what-travels-between-communities.md).
+
+For a tenancy, an agreement can show when a right to occupy began. A person may never move in. [Evidence of actual residence](../understanding-identity/proving-a-fact-for-the-first-time.md) can be different. A landlord can also confirm a deposit was returned without offering an opinion about a former tenant.
 
 ## Withdrawing authority
 

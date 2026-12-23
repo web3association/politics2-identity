@@ -1,43 +1,29 @@
 ---
-description: >-
-  Checks done once and reused, lower costs, inclusion and portability, and the
-  conditions each depends on.
+description: "When repeated checks justify reusable evidence and when a simpler repair achieves as much."
 ---
 
 # What self-sovereign identity makes possible
 
-Self-sovereign identity is not valuable for its own sake. It is worth adopting where it makes possible something that was too costly, too risky or too easy to abuse before. Each opportunity depends on conditions that do not hold automatically.
+Ask what still needs fixing after the service accepts equally good paper evidence, corrects errors promptly and stops keeping unnecessary copies. Those improvements are available without a wallet. A remaining problem might justify one.
 
-## Checks done once and reused
+## What would change for Alice?
 
-Today the same facts are checked again and again, by each bank, landlord, employer and service. A credential issued once can be presented many times. A resident proves their address once to the council, then uses the credential for a consultation, a library card and a parking permit.
+Alice has proved where she lived on 1 May. The consultation closes a week later. The library checks current residence in June. A parking permit covers one particular vehicle. Reusing the same dated finding works for the first decision. The library has to decide how recent a finding it accepts. The permit office needs a separate fact about the vehicle.
 
-This depends on verifiers trusting the issuer's check, which needs shared rules on how issuers are recognised.
+Where each service would otherwise inspect the tenancy agreement, a district card can already hide the rent. A digital credential might save a journey, disclose a different part of the record to each service and let Alice present it without the council seeing each use. Compare the information actually left behind in [separate service records](../superintelligence-and-identity/inference-across-services.md).
 
-## Lower costs
+## Who saves work?
 
-Reusing checks cuts the cost of each new interaction. The largest savings come where checks are repeated most: votes and consultations, opening financial accounts, right-to-work and right-to-rent checks, and checks on who stands behind an AI agent.
+An issuer pays to check the original evidence, keep it current and reissue credentials. A verifier may save staff time. The holder might save travel or spend hours resolving a rejected presentation. An issuer that bears every cost while other services save money may have little reason to participate. Compare a shared service fee with direct public funding for essential uses. A fee on every presentation can encourage tracking and deter small services.
 
-The savings must exceed the cost of issuing credentials, running wallets and handling recovery. [Could referendums become cheaper and more frequent?](../identity-and-political-governance/could-referendums-become-cheaper-and-more-frequent.md) tests this for local votes.
+For repeated checks, count the original enquiries actually avoided. If the verifier still repeats the full check, an extra credential can increase cost. [Consultation costs](../identity-and-political-governance/could-referendums-become-cheaper-and-more-frequent.md) show how the answer changes when an inexpensive digital form already exists.
 
-## Inclusion
+## Who gains access?
 
-People without conventional documents can be enrolled through vouching or in-person checks, and then hold the same credential as anyone else. People who move often can carry their records with them.
+A housing worker can provide evidence for a newcomer. The gain comes initially from recognising that evidence. A reusable credential adds something if a second organisation accepts the finding without making the person ask the worker again. It may also let someone escape a sponsor's influence. If the second organisation insists on contacting the sponsor, that gain disappears.
 
-This only works if non-digital routes and assisted access remain. A system that works only on a smartphone excludes more people than it includes.
+Similarly, [a portable qualification](../identity-reputation-and-collateral/what-travels-between-communities.md) has value when its recipient can interpret it. A common file format alone cannot settle professional equivalence or force recognition.
 
-## Portability between communities and networks
+## When to introduce it
 
-A record of a role held in one organisation can be presented to another. A resident who moves can carry evidence of their tenancy history. Someone who oversaw one organisation's AI agents can take attestations from its members to the next.
-
-This needs credentials to follow common standards, and verifiers to be willing to recognise issuers outside their own community.
-
-## A foundation for the rest
-
-The application groups that follow build on these opportunities:
-
-* **Political governance.** Proving eligibility for local and regional decisions cheaply, delegating to known delegates and holding referendums more often. See [who can vote in which decisions?](../identity-and-political-governance/who-can-vote-in-which-decisions.md)
-* **Web3 networks.** Building trust between pseudonymous users and keeping identity infrastructure out of any single company's control. See [why Web3 networks need identity](../identity-and-web3-networks/why-web3-networks-need-identity.md).
-* **Reputation and collateral.** Letting good records and capped guarantees stand in for some of the cash now demanded as deposits. See [identity as collateral](../identity-reputation-and-collateral/identity-as-collateral.md).
-
-None of these needs a single identity that follows a person everywhere. Each needs the right fact, from the right issuer, presented only where it is needed.
+Favour credentials people can present themselves where several services accept the evidence, the check is reliable for the period concerned and people gain privacy, access or enough saved work to justify the costs. Keep an independent route for losing the device or leaving the provider. Where a single office needs a current answer, start with [the simpler local alternative](../types-of-identity-system/identity-models-compared.md).

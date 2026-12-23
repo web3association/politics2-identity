@@ -6,7 +6,7 @@ description: "How superintelligence helps both the people inventing identities a
 
 A convincing conversation proves little about whether someone may vote or claim a payment. Decide which fact matters before asking for evidence.
 
-Superintelligence already makes detailed writing and translation available at a scale beyond an unaided speaker. That helps someone participate in a second language. It also lowers the cost of presenting a convincing borrowed identity. A service can use similar capabilities to find inconsistencies. Both sides can improve at once.
+A person using superintelligence can produce many versions of a message and translate it for different audiences. That helps someone participate in a second language. It also lowers the cost of presenting a convincing borrowed identity. A service can use similar capabilities to find inconsistencies. Both sides can improve at once.
 
 The [2023 professional writing study](https://pubmed.ncbi.nlm.nih.gov/37440646/) tested help with producing text. Estimating impersonation or detection rates requires a different study.
 
@@ -24,3 +24,9 @@ A live interaction tests what happened in that exchange. Account access shows co
 Compare staff review, a simple register check and assisted review against cases resolved independently. Include people using speech aids, shared devices and translation. Measure how many genuine participants abandon each route as well as how many false claims pass.
 
 Use a flag to request review. Provide a private way to correct the record before the deadline. Where the argument is useful regardless of authorship, publish it without claiming that each message represents [a separate person](proof-of-personhood.md).
+
+## When an official denies giving an instruction
+
+A recording appears to show a councillor cancelling a meeting. The councillor denies it. A convincing imitation can mislead residents. The possibility of imitation can also give someone a reason to disown a genuine statement. Ask the office responsible for the timetable to confirm the decision through a channel residents already know. Check the minutes and hear from other people present.
+
+Preserve the disputed material for independent review. Explain what is settled about the meeting separately from what is known about the recording. If the office itself is implicated, let another authorised body confirm the arrangements in time for residents to attend. Treating every disputed message as false could silence a genuine witness.

@@ -22,3 +22,9 @@ In the first row, without screening all 100 invalid attempts pass and no valid s
 Test a lost device, inaccessible prompt, incorrect address and unavailable connection. Offer staffed and accessible alternatives and provisional receipt where the rules allow it. For an essential payment, name who can arrange interim support. Correct the underlying register and revisit other decisions using the same record.
 
 Measure abandonment before submission, review time, successful appeals and corrections made before the deadline. Compare with ordinary review under the same staffing budget. If screening excludes more people without a compensating improvement, withdraw it. A binding ballot requires its own eligibility, secrecy and challenge procedures.
+
+## Is there enough time to review every flag?
+
+The first row needs 288 reviews. If one reviewer can finish 50 cases a day, five days provide 250 decisions. Even if every decision is correct, 38 submissions remain unresolved. The number of genuine people still waiting depends on which cases staff reached first. It could range from zero to 38 because there are 90 invalid submissions among the flags.
+
+The second row gives a much higher share of correct flags but needs 1,080 reviews. At the same rate, allow 21 full days and another 30 cases on day 22. A screen can become more accurate about the people it flags while the review service becomes less able to protect them. Test [what happens when the same staff are replacing credentials](../adoption-and-evaluation/a-worked-pilot.md).

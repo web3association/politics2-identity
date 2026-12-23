@@ -19,3 +19,9 @@ Map which records each issuer, verifier and supplier retains. Repeat using separ
 A public register may simplify correction while concentrating access. Several branded wallets may share the same operator. Offer an offline route and compare its waiting time and disclosures with the online route. Restrict reuse by purpose and give residents a way to challenge an inferred profile.
 
 For a [secret ballot](../identity-and-political-governance/ballot-secrecy-verifiable-results-and-coercion.md), keep the eligibility check apart from the recorded choice. Examine whether timestamps or support records can reconnect them. If ordinary administration can reveal a person's vote, change the process before using it for a binding decision.
+
+## When the inference is wrong
+
+A supplier groups evening visits, travel records and the timing of permit renewals, then labels someone as having moved away. The resident still lives locally and is caring for a relative. Ask the service that relied on the label to disclose the reason for the decision and accept direct evidence of residence. Restrict further use of the inference during review.
+
+Correcting the dates alone will leave the label intact if all three observations were true. Challenge the inference separately, reopen affected decisions and check whether recipients updated their records. [The correction process](../rights-risks-and-safeguards/errors-appeals-and-redress.md) must work even where the supplier refuses to reveal a commercial scoring method.

@@ -1,53 +1,62 @@
 ---
-description: >-
-  A pilot that starts with an advisory consultation, with what to measure and
-  what would justify expanding, revising or stopping it.
+description: "How to compare a simpler repair with a reusable credential and decide whether to continue."
 ---
 
 # A worked pilot: from first credential to a regional vote
 
-A pilot should test the proposals where failure is affordable and learning is possible. This one returns to Alice's region and starts with advisory consultations, long before any binding vote.
+Alice's council wants to learn what people think about a new park. Anyone can submit a suggestion. It also wants to count support once per resident on 1 May. Run the test on the advisory count. Keep the right to put forward an idea independent of every check below.
 
-## Stage 1: cost the existing process
+## Stage 1. Establish who could be missing
 
-Before changing anything, record the cost and performance of the current approach to a consultation: printing, posting, staff time, responses received, responses rejected as ineligible or duplicated, and complaints. This is the baseline.
+Define residence, the closing date, appeal arrangements and the population the result is meant to describe. Estimate coverage independently of the proposed register. Check a sample of households and work with services reaching people without a fixed address. Protect confidential addresses. Compare early estimates with people discovered later and state what the sample could miss.
 
-## Stage 2: issue credentials
+The [Electoral Commission's study of the December 2022 registers](https://www.electoralcommission.org.uk/research-reports-and-data/electoral-registration-research/2023-report-electoral-registers-uk) estimated completeness of Great Britain's local government electoral registers at 86% overall, 39% among eligible people resident at their address for up to a year and 95% among those there for more than 16 years. Completeness means correct registration at the current address. These figures concern electoral registration. They illustrate why the council should check new residents separately, without supplying a local estimate of missing park participants.
 
-* Offer residency credentials to all residents, based on the council's existing register.
-* Provide wallet apps and cards, with assisted enrolment at libraries and council offices.
-* Record take-up by age, area and other characteristics, to spot who is being left out.
-* Keep the existing route open to everyone throughout.
+## Stage 2. Make three comparisons
 
-## Stage 3: run advisory consultations
+1. Measure the present arrangements, including visits, staff cover, printing, post, failed applications, complaints and time spent by residents.
+2. Repair the present process. Accept alternative evidence, avoid retaining whole documents, offer private assistance and allow provisional submissions. Try a simple digital form alongside paper.
+3. Give the same protections to the credential route. Offer a card or wallet and include issuance, replacement, support and exit costs. Keep the existing route available.
 
-Run two or three advisory consultations, such as the park decision, with credentials and the existing route side by side. Test participation through each route, recovery for people who lose phones or cards, appeals for people wrongly excluded, privacy by checking whether responses can be linked to people, and security through independent testing.
+Run several comparable consultations. Where suitable, vary which invitation or help is offered first by random allocation while keeping every route open. Compare everyone offered each approach, including those who never use it. This can estimate the effect of offering a route. People who choose a wallet may differ from people who decline it. Their relative completion rates alone cannot establish what caused the difference.
 
-In a separate [illustrative consultation](../superintelligence-and-identity/wrongful-exclusion.md), 90 of 288 flags are correct. Test how many of the other 198 people can obtain a decision before the consultation closes. Keep this exercise separate from the binding vote.
+## Stage 3. Measure outcomes
 
-## Stage 4: measure
+| Measure | What to record |
+| --- | --- |
+| Reach | Estimated eligible population, people reached, people who tried, completed submissions and valid choices counted by the deadline |
+| Exclusion | People wrongly refused, delayed, deterred or still waiting, with outcomes of appeals |
+| Integrity | Duplicate or ineligible submissions accepted, genuine replacements refused and attempts caught before counting |
+| Privacy | What an independent reviewer could infer from routine records across the services, including support and backups |
+| Cost | Set-up, each extra round, retained alternatives, residents' time, corrections and supplier replacement |
 
-| Measure                              | What it shows                                                                  |
-| ------------------------------------ | ------------------------------------------------------------------------------ |
-| Take-up                              | How many eligible residents hold a credential, and who does not                |
-| Wrongful exclusions                  | How many eligible residents were turned away, and how quickly it was put right |
-| Wrongful acceptances                 | How many ineligible or duplicate responses got through                         |
-| Privacy failures                     | Whether any responses could be linked to individuals                           |
-| Staff time                           | Including assisted enrolment and support                                       |
-| Cost of each additional consultation | After set-up costs, compared with the baseline                                 |
+Use an independent sample of accepted and refused cases to estimate errors, including undetected ones. Report sample sizes and uncertainty. Where no errors appear in a small sample, avoid claiming that none occur. Ask non-participants separately whether they chose to abstain or were prevented. Compare groups where numbers permit without exposing a person's response.
 
-## Stage 5: decide whether to expand, revise or stop
+The [Electoral Commission's study of the 2024 UK general election](https://www.electoralcommission.org.uk/research-reports-and-data/our-reports-and-data-past-elections-and-referendums/voter-id-2024-uk-general-election) illustrates the distinction. In Great Britain 0.08% of people recorded as trying to vote at polling stations failed to get a ballot because of voter identification requirements. In a survey, 4% of respondents who said they had not voted gave an identification-related reason without prompting. Different populations and methods make the percentages unsuitable for addition or direct comparison.
 
-Before the pilot, agree limits for wrongful exclusions, duplicate or ineligible responses and the time available for appeals. Compare the same measures across groups and against the existing process.
+## Stage 4. Can the same staff keep both promises?
 
-* **Expand** to a rehearsal of a regional vote if exclusions fall, the agreed limits are met, independent checks find no privacy failure and each further consultation costs less.
-* **Revise** if some groups were left out, recovery was too slow or costs were higher than expected.
-* **Stop** if credentials excluded more people than the existing process, a serious privacy or security failure occurred, or the savings did not appear.
+Combine two earlier hypothetical cases in one three-day advisory exercise.
 
-Publishing the criteria before the pilot stops them being adjusted afterwards to fit the results. [Money](https://money.economy2.org) takes the same approach to piloting a holding charge, setting out in advance how it would be reviewed and, if necessary, stopped.
+* [Replacement requests](../self-sovereign-identity/recovery-expiry-revocation-and-correction.md) affect 600 residents. If 400 have a genuinely independent route, 200 need appointments. Staff can handle 100 appointments a day, giving 300 places.
+* [Screening 10,000 submissions](../superintelligence-and-identity/wrongful-exclusion.md) raises 288 flags. Of these, 90 are correct and 198 concern genuine submissions. Suppose each review takes the same time as a replacement appointment.
+
+Each queue would fit alone. If they use the same team, the work totals 200 + 288 = 488 appointments. With distinct cases the shortfall is **188**. Even where the same people appear in both queues, one appointment has to resolve both problems in at least 188 cases for the work to fit. Someone who cannot reach an appointment may still miss out.
+
+Compare starting earlier, adding staff, suspending the extra screen and taking provisional submissions. A provisional receipt protects the filing date but leaves work to finish before the result can be relied on. Repeat with one office unavailable. Record unresolved cases, who lost the opportunity and whether each option changes the result.
+
+## Stage 5. Decide what to retain
+
+Before starting, publish the limits for error, delay and cost appropriate to this decision, who can halt the trial and who reviews the evidence. Specify what happens if criteria conflict.
+
+* **Stop the affected use** if private choices can be recovered, an essential fallback fails or a serious pattern of lost rights remains. Switch to a working route, notify affected people safely and reopen decisions where necessary.
+* **Revise and repeat** if access worsens for a group, the sample cannot rule out a material harm or staff miss deadlines. Keep improvements that worked independently.
+* **Expand the specific use** when independent checks support the access and privacy claims, agreed limits hold across affected groups and the gains justify the [extra cost over the repaired service](../identity-and-political-governance/could-referendums-become-cheaper-and-more-frequent.md). A more expensive route may be worth retaining if it restores access for people the cheaper route misses.
+
+Publish the basis for the decision, including dissent and any changes to the original criteria. Let a participant challenge the record.
 
 ## Should the region hold a binding vote?
 
-In the rehearsal, assume the council can no longer rely on the credentials already issued. Include people who have already voted, moved home or lost a device. Record separately how many residents were wrongly denied a permitted replacement vote and how many secured a second counted vote. If the proposal allows [split delegation](../identity-and-political-governance/direct-voting-and-delegating-voting-power.md#what-if-alice-has-two-delegates-and-a-replacement-credential), repeat the rehearsal with one delegate unreachable. Check that everyone entitled to vote has a reachable route, duplicate votes are caught and appeals finish in time. Budget for [repeated checks over several years](../superintelligence-and-identity/p-versus-np-and-control-of-identity.md) if digital evidence remains unreliable.
+A consultation can succeed without establishing that a new voting channel is fit for a binding poll. Run a separate rehearsal with synthetic choices and volunteer participants. Include disputed registration, a lost phone, an unavailable issuer, a resident who has already voted, [two delegates with one unreachable](../identity-and-political-governance/direct-voting-and-delegating-voting-power.md) and a private in-person override.
 
-Require separate evidence of [ballot secrecy, verifiable results and resistance to coercion](../identity-and-political-governance/ballot-secrecy-verifiable-results-and-coercion.md) before any binding use. Keep paper voting available. If only the staffed polling station meets these conditions, use it for the binding vote even if digital consultations saved money.
+Have independent observers reconcile the total without reconstructing individual choices. Rehearse a close result, a missed deadline and a service that remains unavailable for [several years](../superintelligence-and-identity/p-versus-np-and-control-of-identity.md). Require a lawful basis for the poll and assess [secrecy, independent scrutiny and protection against coercion](../identity-and-political-governance/ballot-secrecy-verifiable-results-and-coercion.md) separately. If only the staffed polling station meets the requirements, retain it for the binding decision even if the digital consultation saved money.

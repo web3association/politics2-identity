@@ -1,41 +1,50 @@
 ---
-description: >-
-  Why a register the community already keeps is the simplest way to count each
-  person once, how other methods compare, and why uniqueness should be tied to a
-  purpose rather than to a lifelong number.
+description: "Which records help count one entitlement when people can qualify or participate in several ways."
 ---
 
 # Counting each person once
 
-Some decisions must count each person once: a vote, a consultation response, a one-off payment. The simplest way is to rely on a register the community already keeps. An electoral roll or membership list can supply one entry per eligible person where omissions and duplicates have been resolved. Other methods exist, and each trades one risk against another.
+Start by defining the unit. The council wants to know how many distinct residents support a park. The cooperative wants one vote per member. A housing scheme might pay one grant per household even when three adults qualify. A library may accept any number of suggestions. The unit determines what counts as a duplicate.
+
+Use an existing list where it covers the right people on the right date and omissions can be corrected. Sample records for accuracy and people outside the list for omissions. Two errors that cancel in the total can still deny one person a vote and give another two.
 
 ## Methods compared
 
-| Method              | How it detects duplicates                                             | Who it tends to exclude                                                    | Recovery                                             | Privacy                                                        | Cost                                    |
-| ------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------------------------------------------------- | -------------------------------------------------------------- | --------------------------------------- |
-| Document checks     | Matches against a register of issued documents                        | People without documents, or with inconsistent ones                        | Reissue after a new check                            | Reveals a legal identity to the checker                        | Low where documents exist               |
-| Biometrics          | Compares a fingerprint, face or iris with everyone enrolled           | People whose features scan poorly, such as manual workers and older people | Hard, because biometrics cannot be changed if stolen | High risk, because it creates a permanent and sensitive record | Devices and a large comparison database |
-| Peer vouching       | Members vouch for new members, and analysis spots suspicious clusters | People with few connections                                                | Ask the vouchers again                               | Reveals social connections                                     | Participants' time                      |
-| In-person enrolment | People attend events at the same time, so no one can be in two places | People who cannot travel or attend                                         | Attend again                                         | Strong if no record is kept                                    | Organising the events                   |
-| Puzzles             | Little, because automated solvers now pass many                       | Few                                                                        | Easy                                                 | Strong                                                         | Low                                     |
+| Method | What it checks | Main cost or exclusion |
+| --- | --- | --- |
+| Document against a register | Whether an accepted record already exists | Missing records, spelling differences and the cost of resolving matches |
+| Biometric comparison | Whether a new sample resembles one already enrolled | Equipment, sensitive data and review of possible matches |
+| Peer vouching | Whether existing members recognise the applicant | Time, pressure and disadvantage to newcomers |
+| Simultaneous gatherings | Whether a person can appear at two places at once | Travel, timing and accessibility |
+| Puzzles | Whether a task was completed | Barriers for some users and little evidence of uniqueness |
 
 ## What each method shows
 
 * **Document checks** inherit the strengths and weaknesses of the documents. They are only as unique as the register behind them, and they fail the people that register never recorded.
-* **Biometrics** can compare each new enrolment with earlier entries at scale without a pre-existing civil register. A possible match needs review before anyone is excluded. India's Aadhaar does this for well over a billion people. The cost is a permanent record of each person's body, and a failure rate that falls hardest on people who are already disadvantaged. [National e-ID in practice](../identity-systems-in-practice/estonia-and-india.md) looks at the evidence.
+* **Biometrics** can compare each new enrolment with earlier entries at scale without a pre-existing civil register. A possible match needs review before anyone is excluded. India's Aadhaar illustrates large-scale enrolment. A search for possible duplicates across a population differs from comparing a sample with one person's record at the point of service. Report false matches and missed matches for each task separately. A retained biometric record can expose a person for years. [National e-ID in practice](../identity-systems-in-practice/estonia-and-india.md) looks at the evidence.
 * **Peer vouching** uses real knowledge but rewards people with large networks. It is open to rings of fake accounts vouching for each other, which systems try to detect by analysing the shape of the network.
-* **In-person enrolment**, sometimes called a pseudonym party, was proposed by Bryan Ford and colleagues: everyone enrols at the same moment in different places, so nobody can enrol twice. It protects privacy well but asks a lot of participants.
-* **Puzzles** show little now, as [bots, AI agents and proof of human participation](../identity-in-the-digital-era/bots-ai-agents-and-proof-of-human-participation.md) explains.
+* **In-person enrolment**, sometimes called a pseudonym party, is a [proposal by Bryan Ford and Jacob Strauss](https://bford.info/pub/net/sybil-abs/). People attend simultaneous gatherings that check each attendee once. Its success depends on organisers also accounting for repeat entries and unattended places. It protects privacy well but asks a lot of participants.
+* **Puzzles** can slow down repeated actions. Solving one gives little evidence of [distinct participation](../identity-in-the-digital-era/bots-ai-agents-and-proof-of-human-participation.md).
 
 Methods can be combined so that each covers the others' gaps. A person might be accepted after a document check or, failing that, with vouching from three established members.
 
-## Uniqueness needs a purpose and a boundary
+## What if Alice lives and works in the district?
 
-One person, one identity sounds simple, but a single lifelong identifier used for everything is exactly what makes tracking easy. The alternative is to tie uniqueness to a purpose and a boundary.
+In a hypothetical second consultation the council accepts residents **or** local workers. The register lists 600 residents. Employers confirm 400 workers, of whom 150 also live in the district. Both lists are correct. There are 600 + 400 − 150 = **850 eligible people**. Giving each entry one opportunity to respond would allow 1,000 responses. Alice could respond as a worker and again as a resident.
 
-Take the park consultation. Alice's residency credential comes from the council's register, which lists each resident once. When she responds, her wallet produces a code derived from her own secret key and the consultation's name. The same credential always produces the same code for the same consultation, so a second response is rejected. A different consultation gives a different code, so the codes alone need not link her responses across consultations. If a replacement wallet has different keys, [preserving participation status](recovery-expiry-revocation-and-correction.md) needs a separate check. Codes of this kind are known as nullifiers.
+* **One combined count.** A registration team can reconcile the two sources for this decision, resolve disputed matches and authorise each eligible person once. This reveals overlaps to the team. Restrict its access, separate it from the choice and destroy the temporary matching records after the challenge period where permitted.
+* **Separate results.** If the council wants to know what each group thinks, Alice belongs in each. Publish the two results and explain the overlap. Adding them would exaggerate the number of distinct people.
+* **Independent issuers.** An employer could confirm employment privately to a registration officer who checks whether the person already qualifies. This avoids handing over the entire payroll but requires a reachable officer, a common basis for matching and a way to challenge a wrong match.
 
-With reliable checks, this can limit each credential to one response per survey or one claim per programme. If [people need several routes to take part](../superintelligence-and-identity/p-versus-np-and-control-of-identity.md), include those who use a desk or a paper form in the same check for previous participation. Keep their choices separate. [A simple worked example](../introduction/a-simple-worked-example.md) follows Alice through the consultation.
+Where none works in time, collect ideas and state what the figures can establish. A count of verified respondents still tells us little about the views of people who stayed away. A binding election needs its own authorised procedure.
+
+## What can a one-use code establish?
+
+Return to the residents-only count. A system can let a holder produce the same code each time they use the same credential for this question, and a different code for another question. Such a code is sometimes called a nullifier. The service can reject a second use of the same code without asking for a name.
+
+That establishes a limit per code. To count people, the issuer must establish who qualifies, the service must check that each code corresponds to a valid entitlement and duplicate credentials must lead to one count. Someone using a new key after losing a phone could otherwise receive a fresh opportunity. Preserve [participation status across replacements](recovery-expiry-revocation-and-correction.md) and include the paper route.
+
+Suppose two offline desks receive a claim at the same time. If neither can see the other's action, each might accept it in good faith. Let a desk receive a provisional submission, reconcile claims before final acceptance and hear disputes privately. For an immediate payment, waiting may itself cause harm. Compare a designated paying office with [limited interim help](../wider-uses-of-identity/public-services-benefits-and-dividends.md).
 
 ## What remains hard
 
@@ -44,4 +53,4 @@ With reliable checks, this can limit each credential to one response per survey 
 * **Control of the register.** Whoever keeps the register can include or exclude people, so registers need the correction and appeal routes described in [when a decision is wrong](../rights-risks-and-safeguards/errors-appeals-and-redress.md).
 * **Open networks.** Counting each person once across a global network, where no shared register exists, is far harder. Whether it can be done at scale and at reasonable cost is an open question, listed in [what the evidence establishes and what remains uncertain](../evidence-and-open-questions/what-the-evidence-establishes.md).
 
-Test the starting register for missing residents and duplicate records. Two valid credentials can refer to one person. Allow correction before relying on [uniqueness within a particular decision](../superintelligence-and-identity/proof-of-personhood.md).
+A register can settle eligibility while leaving the identity of the person using a stolen card uncertain. Give the holder a private route to report misuse. If later instructions have priority, the task is to establish [which instruction survives](../identity-and-political-governance/direct-voting-and-delegating-voting-power.md), even where several submissions were permitted.
