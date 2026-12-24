@@ -16,6 +16,18 @@ An organisation can limit purchasing authority with an appointment record, named
 | Who might pay? | The cooperative can fund administration from its existing purchasing budget. | The council can compare a shared service with the cost borne separately by its departments. |
 | What could prevent adoption? | Suppliers cannot see a change in time or face losses under unclear terms. | Other offices need different dates, facts or a legally prescribed document. |
 
+## Who goes first?
+
+A credential is worth little until someone accepts it, and few services will build a way to accept it until many people hold one. Each side can reasonably wait for the other. Three ways of starting avoid that standstill.
+
+* **One body does both jobs.** A council issues proof of residence and its own library accepts it. The first use needs nobody else's agreement, and either side can be repaired without a negotiation.
+* **A group agrees together.** Several cooperatives that already share suppliers adopt one form of appointment on the same day. Each gains only if the others join, so a written commitment matters more than the technology.
+* **A funder pays for the shared part.** Checking the original evidence costs the issuer, and the savings fall to whoever accepts it later. A body that funds both can pay for the issuing work directly. Otherwise the services that save can contribute.
+
+Starting inside one council has a danger. Its format, supplier and habits can become the ones everyone else must follow. Agree at the outset that a second, unrelated issuer will be brought in early, and use that test to find whatever only works for the first. If the second cannot join on fair terms, the arrangement has produced another shared account under a new name.
+
+Before adding each service, apply [the test for services taken together](../types-of-identity-system/identity-models-compared.md#what-if-every-service-makes-the-same-sensible-choice). The tenth service to join may save the least and complete a dependence nobody chose.
+
 ## Test a representative's authority
 
 Start with one category of non-urgent repairs. Record how often the current process accepts a wrong order, delays a valid one or requires repeated calls. Give both the existing process and a trial credential the same staff cover and spending limits. Run simulated withdrawals and disputed handovers before allowing either to create commitments.
