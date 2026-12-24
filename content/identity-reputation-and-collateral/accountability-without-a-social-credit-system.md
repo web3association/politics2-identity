@@ -35,7 +35,7 @@ A system described as voluntary can become compulsory in practice. If every land
 * **Is declining free of penalty?** People who decline face no worse terms than the missing evidence justifies.
 * **Who decides on new uses?** A credential issued for one purpose cannot be demanded for another without a public decision.
 
-Where essential opportunities depend on joining, the safeguards need to be stronger, and the law may need to limit who can demand which credentials.
+Where essential opportunities depend on joining, the safeguards need to be stronger, and the law may need to limit who can demand which credentials. [Should a digital identity be compulsory?](../rights-risks-and-safeguards/should-a-digital-identity-be-compulsory.md) considers what a government would have to show before requiring one.
 
 ## Accountability worth keeping
 

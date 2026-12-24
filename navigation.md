@@ -41,6 +41,7 @@
 
 * [Privacy, surveillance and uses people did not agree to](content/rights-risks-and-safeguards/privacy-and-surveillance.md)
 * [Exclusion, fraud and coercion in practice](content/rights-risks-and-safeguards/exclusion-fraud-and-coercion-in-practice.md)
+* [Should a digital identity be compulsory?](content/rights-risks-and-safeguards/should-a-digital-identity-be-compulsory.md)
 * [When a decision is wrong: errors, appeals and redress](content/rights-risks-and-safeguards/errors-appeals-and-redress.md)
 * [Who governs the identity system?](content/rights-risks-and-safeguards/who-governs-the-identity-system.md)
 
