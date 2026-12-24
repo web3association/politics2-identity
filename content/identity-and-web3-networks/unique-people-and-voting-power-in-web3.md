@@ -12,7 +12,7 @@ What is the vote deciding? In a voluntary budget, a vote weighted by tax paid ca
 
 * **People may be able to leave.** Where users can readily transfer assets, settle claims and find another service, leaving can protect them against decisions they oppose. Where leaving would mean losing savings or an income, the case for guaranteeing everyone a voice is stronger.
 * **Contributions differ widely.** Some participants pay large amounts in tax and bear most of the consequences of a decision, while others barely use the network.
-* **Fake accounts.** Equal votes per account invite Sybil attacks, and no method yet shows, at global scale and reasonable cost, that accounts belong to distinct people.
+* **Fake accounts.** Equal votes per account invite Sybil attacks, and each way of telling people apart that has been [tried on open networks](../superintelligence-and-identity/proof-of-personhood.md#what-has-been-tried-on-open-networks) leaves some people out, exposes sensitive data or depends on trusting an issuer.
 * **Global electorates.** A network's users may live anywhere, so there is no natural community whose members share a stake in every decision.
 
 ## Designs that would need checks for unique people
