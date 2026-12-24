@@ -29,11 +29,25 @@ Every identity system creates records, and every record can be misused. The desi
 
 ## Verifiers demanding more than they need
 
-Even when credentials support selective disclosure, a verifier can ask for everything, and a person who needs the service may have little choice. Remedies include rules that limit what each kind of verifier may request, wallets that warn users when a request looks excessive, and a way to report verifiers that ask for too much. The [European Digital Identity Framework](https://eur-lex.europa.eu/eli/reg/2024/1183/oj) provides for registration of relying parties and a statement of the data they intend to request. Check actual requests against that statement and offer an independent route to challenge excess.
+Even when credentials support selective disclosure, a verifier can ask for everything, and a person who needs the service may have little choice. Remedies include rules that limit what each kind of verifier may request, wallets that warn users when a request looks excessive, and a way to report verifiers that ask for too much. The [European Digital Identity Framework](https://eur-lex.europa.eu/eli/reg/2024/1183/oj) requires organisations that want to rely on a wallet to register and say which data they intend to request. A regulator can compare actual requests with that statement, and people need an independent route to challenge a service that asks for more.
 
 ## Identity checks spreading to new uses
 
 A credential designed for one purpose can become required for others. Age checks spread to news sites, residency credentials become needed in shops, records of past roles become a condition of jobs. Each step may seem reasonable, but together they build the comprehensive tracking the system was meant to avoid. New compulsory uses should need a public decision, as [accountability without a social credit system](../identity-reputation-and-collateral/accountability-without-a-social-credit-system.md) argues.
+
+## Could easier proof lead to more demands for it?
+
+Showing a driving licence reveals far more than a single yes or no. It is also a nuisance, and the nuisance limits how often anyone asks. Suppose someone shows a licence twice a month. A credential that proves only "over 18" replaces it, one tap is enough, and services start asking twice a day.
+
+Each check now reveals less, but there are about 60 a month instead of two. Each one can record a time and a place, and each can fail. If one check in 200 wrongly refuses people, that person used to be refused about once every eight years. They are now refused more than three times a year.
+
+Revealing less in each check therefore does not settle whether the check should exist. Three limits deal with the number of checks directly.
+
+* **Justify the check before its method.** A service states what harm the check prevents and why a cheaper change, such as a spending limit or moderation, would not do.
+* **Limit who may ask.** Rules name the kinds of service that may demand a particular fact, and a wallet shows when a request falls outside them.
+* **Publish the totals.** Services report how many times they asked, how many people were refused and how many gave up. A rising total prompts a review even if every single request was lawful.
+
+More checks can sometimes be worthwhile. A bank that confirms each large transfer may prevent losses its customers care about. The test is whether the people being checked gain enough from it. For sensitive facts such as health, nationality or belief, agree the limits before issuing a credential that makes asking easy.
 
 ## Design choices that reduce the risks
 
@@ -48,6 +62,8 @@ A credential designed for one purpose can become required for others. Age checks
 Review [what repeated proofs disclose together](../superintelligence-and-identity/inference-across-services.md). Include timing and requests for help across services using the same supplier.
 
 ## What should a service remember?
+
+Assume that a future owner, government or intruder may one day read whatever is kept. [Earlier registers](../background/a-short-history-of-identity-and-identification.md#when-a-register-passes-into-other-hands) were turned against the people in them by authorities who had not created them. Records that no longer exist cannot be misused, so each one needs a reason to be kept and a date to be destroyed.
 
 The library may need a link between a reader and an outstanding loan. A return ends the need to send reminders. A dispute about damage may justify keeping the record longer, but only for those handling the dispute. Keep aggregate borrowing statistics separately. A lender asking for the person's reading history has no claim on it merely because the library once needed a name.
 

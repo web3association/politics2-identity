@@ -44,6 +44,28 @@ A [good name](../identity-reputation-and-collateral/identity-as-collateral.md) c
 
 A rule based on a proportional share of an independently established contribution may need no count of people. A per-person entitlement does. The case for a common proof across an entire open network remains unsettled. Compare the extra misuse it prevents over checks at each distribution with disclosure, cost, refusal and concentration of access. Include [people represented by custodians](../identity-and-web3-networks/unique-people-and-voting-power-in-web3.md) and those disputing the starting records.
 
+## Which recommendations remain untested?
+
+Some of the advice follows from the decision itself. Some depends on people, suppliers and institutions behaving as expected, which only use can show.
+
+| Recommendation | What supports it now | What is still untested | What would count against it |
+| --- | --- | --- | --- |
+| Ask for less evidence | A fact that cannot change the decision adds only exposure and refusals. | How much more abuse services face once they stop recording names. | Added losses or harm that outweigh the exclusion and exposure avoided. |
+| Use credentials people hold | They can be checked without telling the issuer, and can be moved between wallets where the rules allow. | Whether more people finish the task, and whether they really can change provider. | Fewer people finishing than with a repaired existing service, or every use still passing through one company. |
+| Hold cheaper, more frequent consultations | The worked costs fall when a digital check replaces postal or in-person work. | Whether more people take part and whether different people do. | Turnout falling with each extra vote while the same people respond. |
+| Let agents act within mandates | A shared total holds if every supplier enforces it. | Whether suppliers will check it and act on withdrawals in time. | Commitments made after a withdrawal, or losses above the agreed total. |
+| Carry records of work | One assessment can serve several recipients. | Whether recipients rely on it and newcomers still get a chance. | Recipients repeating the assessment anyway, or people without a record waiting longer for work. |
+| Accept smaller deposits and capped guarantees | The arithmetic shows who bears each loss. | Whether losses stay below the savings without pressure on guarantors. | Losses, or harm to guarantors, greater than the money released to tenants. |
+
+## What are the strongest objections?
+
+* **Easier proof will be demanded more often.** This is the most serious objection to reusable credentials, because the technology that protects each check also makes checks cheap to impose. Selective disclosure does not answer it. [Limits on who may ask](../rights-risks-and-safeguards/privacy-and-surveillance.md#could-easier-proof-lead-to-more-demands-for-it) might. Where nobody can enforce such limits, the objection is strong enough to reject a reusable credential for sensitive facts.
+* **Any check excludes someone.** A better check can still leave the hardest cases behind while the average improves. It decides the matter when the right at stake is essential and no other route works in time. Then the service should decide without the check or carry the risk itself.
+* **Simpler tools do as well.** Often they do. A letter, a corrected list or a shared account should be the starting point, and a credential has to beat the repaired version. The objection is weaker when many services come to depend on the same simple tool.
+* **People stay away for other reasons.** Those who distrust the council or see no effect from earlier votes will not return because proof became easier. If so, spend the money on acting on results before spending it on identity.
+* **Holding evidence shifts work onto the person.** Backups, renewals and lost devices become their problem. The objection succeeds where help with recovery is missing, slow or charged for. A person should be able to leave that work to an institution they choose and can change.
+* **Anonymity protects abusers.** It can. The answer is to limit what an unidentified person can do, such as how often they can post or how much they can owe, before asking everyone who they are. Where harm is severe and the person must answer for it, a confidential record of identity with controlled access may be justified.
+
 ## What can be decided now?
 
 Drop a demand for identity where the decision works equally well without it. Separate authority from account access and give people a way to challenge a refusal before it costs them a right. Those choices can be made with existing records and staff where the institution has the power to change its procedure.
