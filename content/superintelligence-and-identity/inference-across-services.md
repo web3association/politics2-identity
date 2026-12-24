@@ -12,6 +12,21 @@ A wallet proves local residence for a consultation, age for an evening event and
 
 That inference may be wrong. A journalist, interpreter and supporter could attend together. Reusing a distinctive written statement across services can also link pseudonyms. An employer buying an inferred reputation may never see the uncertainty behind it.
 
+## Can an anonymous post stay anonymous?
+
+Removing a name leaves the words. People repeat phrases, mention the same dog, describe the same journey to work. A patient investigator could always follow such clues for one person. Superintelligence can follow them for everyone at once.
+
+A [2026 study by Simon Lermen and colleagues](https://arxiv.org/abs/2602.16800) tested language models on matching pseudonymous accounts to the people behind them. In its strongest result the method found 68% of the matches, and 90% of the matches it proposed were correct. The best earlier method found almost none. People who had written more were much easier to identify. The tests used accounts already publicly linked to a person, or one person's history split in two. They do not measure how well the method finds someone who deliberately keeps two lives apart.
+
+This changes what a council should promise when it invites anonymous comments.
+
+* **Offer a one-off route.** A comment that belongs to no account cannot be added to a history. Keep pseudonymous accounts for conversations that need a reply.
+* **Publish less than was received.** A facilitator can publish the point about a dangerous crossing and leave out the school run that identifies the parent. Let the contributor check the summary before it appears.
+* **Promise only what the service controls.** It can say that it keeps no name or address. It cannot say that nobody will ever work out who wrote the words.
+* **Offer a confidential hearing when the risk is serious.** Someone reporting an employer may be safer telling an independent person than posting even without a name.
+
+Anonymity remains worth offering. Most comments are of no interest to an investigator, and withholding a name still protects someone from a neighbour, an employer or a casual search. It gives weaker protection to people who write often, or whom a well-resourced opponent wants to find.
+
 ## Test the combined disclosure
 
 Map which records each issuer, verifier and supplier retains. Repeat using separate identifiers by service, proof of only the required fact and shorter retention. Ask an independent reviewer what can still be linked using ordinary operating records. Include backups, support requests and replacement providers.

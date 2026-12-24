@@ -28,6 +28,7 @@ Disclosing less does not mean disclosing nothing.
 * **The issuer.** A visible issuing authority can narrow the possible holders to a small district or profession.
 * **The timing and context.** The verifier knows when and where the proof was presented.
 * **Network data.** An internet address or a device fingerprint can identify someone even when the proof does not.
+* **The words themselves.** A proof can hide a name while the comment sent with it gives the writer away. [Writing can be matched across accounts](../superintelligence-and-identity/inference-across-services.md#can-an-anonymous-post-stay-anonymous) on a scale that was impractical before.
 * **Repeated values.** If each presentation exposes the same signature or identifier, verifiers who compare it can link the uses. Some formats generate fresh values for each presentation, and others do not.
 
 ## When repeated use can be linked
