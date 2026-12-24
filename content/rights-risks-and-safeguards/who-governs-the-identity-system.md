@@ -41,9 +41,20 @@ Suppose three wallets all use one company's recovery service. The company leaves
 | The wallet supplier closes | Accepted evidence and pending claims | Move to an unrelated provider or obtain reissue without signing in to the failed one. |
 | An issuer closes | Historical awards, releases and decisions | Ask a records custodian to confirm an earlier award and explain how to challenge an error. |
 | A live register is disputed | A way to contest the underlying fact | Use independent evidence and an officer with power to act. A mirror of the same error cannot decide the claim. |
+| A phone platform changes its rules | Access for people whose phone or operating system is no longer accepted | Complete the task with a card, on a computer or on a phone without the platform's own services. |
 | An accreditor excludes a rival | A fair opportunity to qualify | Publish criteria and reasons, allow appeal outside the accreditor and test genuine interoperability. |
 
 When appointing a supplier, agree the export format, who can take over records, which permissions must stop and how much transition support costs. Test a switch with a person who has no second device. Where copying a credential is inappropriate, arrange reissue with the original rights and deadlines preserved. Verify that the old provider loses its power to act.
+
+## What if the phone decides?
+
+A wallet can come from a public body and still depend on two companies. Most phones run software from Apple or Google. Their shops decide which wallets are offered, and their security checks can decide which phones a wallet will accept.
+
+The [European wallet framework, version 1.7](https://eu-digital-identity-wallet.github.io/eudi-doc-architecture-and-reference-framework/1.7.0/architecture-and-reference-framework-main), prefers distribution through the phone platform's official shop and allows other routes if a person can verify that the wallet is genuine. [Waag, a Dutch organisation that campaigns for public control of technology](https://waag.org/en/article/european-digital-id-wallets-are-gift-google-and-apple/), reports that wallet developers in the Netherlands and Italy used a Google service to check phones. It argues that this can exclude people who use Android without Google's software, and that an open method of checking the hardware is available.
+
+The security check has a purpose. A tampered phone could copy the keys inside a wallet, so an issuer needs some assurance about the device. The open question is who gives it. If only the platform can, a change in its terms could shut out a whole country's wallet users, and no court order against the wallet provider would restore access.
+
+Public wallets should therefore accept more than one way of establishing that a device is safe, publish the reasons for rejecting a type of phone and offer a card for people without an accepted one. A supplier contract cannot remove this dependency. The government or group of countries buying the wallet has the bargaining power to reduce it.
 
 ## Who pays when responsibility is disputed?
 

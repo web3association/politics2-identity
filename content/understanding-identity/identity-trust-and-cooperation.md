@@ -32,6 +32,6 @@ Newcomers face a particular problem. Someone who has just moved, just left schoo
 
 ## People whose lives are poorly documented
 
-The [World Bank's 2025 dataset](https://id4d.worldbank.org/global-dataset) estimates that about 800 million people lacked official identification in 2024. At least 2.8 billion lacked access to a government-recognised digital identity for online transactions. The groups overlap. Some people need a first record. Others already have a document but cannot use it online.
+The [World Bank's 2025 dataset](https://id4d.worldbank.org/global-dataset) estimates that about 800 million people lacked official identification in 2024. At least 2.8 billion lacked access to a government-recognised digital identity for online transactions. The second figure counts the population of countries without a working national system, so it leaves out people elsewhere who have a system they cannot use. The groups overlap. Some people need a first record. Others already have a document but cannot use it online.
 
 A person who changes their name, loses papers when fleeing a country or lives in temporary accommodation may have evidence that the receiving institution cannot interpret. [Nadia's claim to live above a shop](proving-a-fact-for-the-first-time.md) shows how to investigate the fact without giving a landlord or neighbour control over it.

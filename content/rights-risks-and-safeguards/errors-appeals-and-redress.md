@@ -6,7 +6,7 @@ description: >-
 
 # When a decision is wrong: errors, appeals and redress
 
-Every identity system makes mistakes. People are wrongly excluded, wrongly accused and wrongly charged. What matters is how quickly a mistake is found, who can put it right, and what remedy is left if it cannot be undone. The [Law documentation](https://law.politics2.org) on due process set out the general safeguards, and the three cases below apply them.
+Every identity system makes mistakes. People are wrongly excluded, wrongly accused and wrongly charged. What matters is how quickly a mistake is found, who can put it right, and what remedy is left if it cannot be undone. The [Law documentation](https://law.politics2.org) on due process sets out the general safeguards, and the three cases below apply them.
 
 ## Alice is removed from the roll
 

@@ -8,7 +8,9 @@ A convincing conversation proves little about whether someone may vote or claim 
 
 A person using superintelligence can produce many versions of a message and translate it for different audiences. That helps someone participate in a second language. It also lowers the cost of presenting a convincing borrowed identity. A service can use similar capabilities to find inconsistencies. Both sides can improve at once.
 
-The [2023 professional writing study](https://pubmed.ncbi.nlm.nih.gov/37440646/) tested help with producing text. Estimating impersonation or detection rates requires a different study.
+Issuers of official identity already treat this as a practical problem. The [Swiss Federal Office of Police](https://www.fedpol.admin.ch/en/electronic-identity-e-id) postponed the national e-ID planned for the first half of 2027, saying that developments in artificial intelligence pose new challenges. Online applicants were to record a video of their face for comparison with an official photograph. The announcement gives no rate of successful impersonation, so it shows a cautious issuer changing its plans and leaves the size of the risk open.
+
+The conclusion for any service is to depend less on how convincing someone appears. Prefer evidence that does not improve with better imitation: a record the applicant could not have altered, a reply sent through a channel established earlier or a meeting in person.
 
 ## Four similar messages
 

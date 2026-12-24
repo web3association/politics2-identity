@@ -42,7 +42,7 @@ Leakage here is the gap between what a programme disburses and what reaches bene
 
 In Jharkhand, [Muralidharan, Niehaus and Sukhtankar](https://econweb.ucsd.edu/~kamuralidharan/papers/Working%20Papers/ABBA%20%28NBER%20WP%2026744%29.pdf) examined two changes in the public distribution of food.
 
-1. **Authenticating transactions.** The randomised introduction of biometric checks alone showed no measurable reduction in leakage. Households whose records were still unlinked faced losses. An average can conceal that concentration of harm.
+1. **Authenticating transactions.** The randomised introduction of biometric checks alone showed no measurable reduction in leakage. The losses fell mainly on the 23% of households with no identity number linked to their ration card. They received food worth about 49 rupees a month less, and the chance of receiving none rose by ten percentage points. An average across all households would have made the change look small.
 2. **Reconciling deliveries.** The authorities subsequently used recorded transactions when adjusting supplies to shops. The researchers estimated that leakage fell and legitimate households also received less on average. This second comparison relied on trends over time and comparisons across commodities. It carries more uncertainty about what would otherwise have happened.
 
 A shop that can divert part of a valid allocation may continue doing so even after establishing that the intended recipient appeared. A check on the person leaves the amount handed over open. Equally, reducing future supplies on the strength of incomplete transaction records can deprive eligible households. Check both the delivery and the record before reducing an allocation.

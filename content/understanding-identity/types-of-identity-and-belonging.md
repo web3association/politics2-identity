@@ -30,7 +30,7 @@ The difference matters for identity systems. A chosen identity can usually be ke
 Maria has lived in the same town for fifteen years. She works there, her children go to school there and she sits on the committee of the local allotment society. She regards the town as home. Suppose she has citizenship of another country only. Whether she can vote depends on the decision and on who sets the rule:
 
 * **A neighbourhood consultation** on a park might be open to every resident, Maria included.
-* **A local election** depends on national law. In the United Kingdom, for example, [the rules for local elections](https://www.gov.uk/elections-in-the-uk/local-government) differ between England, Scotland and Wales, so some residents without British citizenship can vote in local elections in one nation but would not be able to in another.
+* **A local election** depends on national law. In the United Kingdom, [the rules for local elections](https://www.gov.uk/elections-in-the-uk/local-government) differ. Scotland and Wales let residents of any nationality vote if they have permission to stay. England and Northern Ireland admit citizens of some countries only. Maria could gain or lose a vote by moving a few miles across a border.
 * **A national referendum** may be limited to citizens, in which case Maria cannot vote even if the outcome affects her livelihood.
 * **A decision of the allotment society** is open to its members, whatever their citizenship.
 
