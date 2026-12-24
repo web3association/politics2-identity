@@ -21,7 +21,7 @@ Its strengths are real. People and services know whom to trust and whom to compl
 
 The same concentration of responsibility introduces three risks.
 
-* **A single point of failure.** If the authority makes a mistake, is breached or is captured by a hostile government, everyone in the register is exposed.
+* **A single point of failure.** If the authority makes a mistake, is breached or is captured by a hostile government, everyone in the register is exposed. [Registers have been turned against the people in them](../background/a-short-history-of-identity-and-identification.md#when-a-register-passes-into-other-hands).
 * **Large stores of data.** A central database is a valuable target. One loss can expose information about everyone recorded there, including people who have long since stopped using the service.
 * **Power over people.** The authority can refuse, delay or withdraw recognition, and people have few alternatives.
 

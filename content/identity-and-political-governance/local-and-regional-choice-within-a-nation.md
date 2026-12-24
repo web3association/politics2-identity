@@ -22,6 +22,8 @@ Three considerations matter here. Who bears the consequences? Who has the knowle
 
 How a community verifies cultural or ancestral membership is for that community to decide, and is not covered here. What identity can offer is a way for whoever the community trusts to issue a credential that members hold and present.
 
+A list of who belongs to a cultural, religious or ancestral community needs stronger protection than a list of residents. In hostile hands [it can be used to find people](../background/a-short-history-of-identity-and-identification.md#when-a-register-passes-into-other-hands). Let the community's own institution issue the credential, keep no record of where it is used and give the state no copy of the list. The issuer should keep only what it needs to replace or correct a credential. If a decision can be made by residence instead, no such list is needed.
+
 This only works if membership can be shown reliably and privately. A person may belong to several communities at once, such as a town, a regional language community and a professional association, and should be able to prove each membership without revealing the others.
 
 ## How identity makes it practical
