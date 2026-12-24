@@ -48,4 +48,6 @@ A rule based on a proportional share of an independently established contributio
 
 Drop a demand for identity where the decision works equally well without it. Separate authority from account access and give people a way to challenge a refusal before it costs them a right. Those choices can be made with existing records and staff where the institution has the power to change its procedure.
 
+Bodies that fund or regulate several services can also decide now that no essential service will depend on one identity provider. That follows from [how separate choices combine](../types-of-identity-system/identity-models-compared.md#what-if-every-service-makes-the-same-sensible-choice) and needs no evidence about a particular technology. How much it costs to keep a second route does need local evidence.
+
 Whether to add a wallet, replace an established route or expand a service depends on local evidence. Publish the assumptions behind each choice, compare a repaired existing service and state which failures require a return to it. The [pilot](../adoption-and-evaluation/a-worked-pilot.md) tests one advisory use. It cannot establish that financial guarantees, unattended purchases or binding online elections are ready for adoption.
