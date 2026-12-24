@@ -40,6 +40,14 @@ In every case, a working non-digital route, a quick way to recover and a deadlin
 
 ## How far away is the alternative?
 
-Suppose the only office is open from 10 am to 3 pm. Joan can reach it on the morning bus but the first return is after her carer leaves. Opening a desk has given her no practical way to vote. Compare a mobile team, an appointment with transport and an accessible private venue nearby. Include travel, time off work, interpretation and whether a helper can see the choice.
+Suppose the only office is open from 10 am to 3 pm. Joan can reach it on the morning bus but the first return is after her carer leaves. Opening a desk has given her no practical way to vote. Three alternatives could give her one.
+
+| Alternative | What it solves for Joan | What remains |
+| --- | --- | --- |
+| A booked appointment with transport | She is home before her carer leaves. | It helps only people who know to book. |
+| A private room at the clinic she already visits | No extra journey | It depends on the clinic's opening days and on staff who have no role in her care. |
+| A team that visits her at home | No journey at all | It costs most, and she needs privacy from anyone else in the house. |
+
+Start with the booked appointment, because it reuses the office and its trained staff. Suppose transport costs £15 a person and a home visit £60. Twenty people who can travel cost £300 instead of £1,200, which leaves money for home visits to those who cannot. Offer the choice when someone registers, so that nobody has to discover it in the final week. In every case check whether a helper could see the vote.
 
 Interim support for Leah also has a cost. Name who can approve it and who covers any loss if both the earlier and replacement payments prove valid under the rules. Waiting for a final decision transfers the risk to the person without food. Record the time to usable help as well as the date the account is repaired.
