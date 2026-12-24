@@ -37,6 +37,26 @@ Publish the event that makes a request binding and the event that ends authority
 
 Record the instruction in force, any changes, who acted, what the recipient accepted and when. Keep details long enough for either side to challenge the decision. After a dispute, an independent reviewer needs the earlier terms as well as today's status. Give the recipient evidence of the permitted action without exposing Alice's unrelated history.
 
+## What if Alice can no longer decide?
+
+Every safeguard so far relies on Alice noticing a problem and stopping it. She may lose that ability through illness or injury, and the permissions she gave may keep running.
+
+| Event | Ordinary permission, such as the permit renewal | An agent using superintelligence with a standing budget |
+| --- | --- | --- |
+| Alice is briefly unreachable | It ends on its stated date. | It keeps acting within its limits. Large or unusual actions should wait for her. |
+| Alice loses the capacity to decide | Law may end it, or allow only a prepared power to continue. | Nobody is supervising it, so new commitments should stop. |
+| Alice dies | Authority to act for her ends. Someone else becomes responsible for her affairs. | It may go on renewing, buying and replying in her name. |
+
+England and Wales show how a legal system can prepare for this. A [lasting power of attorney](https://www.gov.uk/power-of-attorney) is made while someone can still decide and lets a chosen person act if they later cannot. It [ends when the person dies](https://www.gov.uk/power-of-attorney/end), and those handling the estate take over. An ordinary login shared with a relative provides neither step.
+
+For any permission that renews itself, settle three things when it is granted.
+
+* **It expires unless confirmed.** Alice confirms it every few months. If she does not, the agent stops making new commitments and keeps its records.
+* **Someone can pause it.** Alice names a person who can suspend the agent but cannot spend, read private messages or take it over. That makes the role safe to give to a friend.
+* **A pause can be reversed.** A false report that Alice has died or lost capacity could cut her off from her own money. Warn her through every channel she has registered, keep rent, heating and medicine paid within existing limits, and require proper evidence before anything permanent happens.
+
+A short interval between confirmations protects someone who falls ill and burdens someone who does not. Set it by what the agent could commit in between. A budget of £20 a month can safely run for longer than authority to sign contracts.
+
 ## If the helper is a service
 
 An agent using superintelligence can prepare the same form or commit Alice repeatedly before she notices. Test [two suppliers sharing one spending limit](../superintelligence-and-identity/agent-authority.md) and a withdrawal that arrives between acceptance and payment. Let Alice suspend the service through an independent route, inspect pending orders and decide what to renew after recovery. A prediction that she would approve another order supplies no permission.
