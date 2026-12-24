@@ -5,9 +5,9 @@
 * **Introduction:** What a resident needs to show to offer an idea, count as a supporter or cast a secret ballot.
 * **Understanding identity:** Recognition, belonging, trust and establishing a fact for the first time.
 * **Identity in the digital era:** Accounts, impersonation, human participation and authorised assistance.
-* **Types of identity system:** Registers, shared sign-in, evidence people carry and community vouching tested on the same decisions.
+* **Types of identity system:** Registers, shared sign-in, evidence people carry and community vouching tested on the same decisions, one service at a time and together.
 * **Self-sovereign identity:** Holding credentials, disclosing selected facts, preventing duplicate claims, recovering access and deciding when reuse helps.
-* **Rights, risks and safeguards:** Surveillance, coercion, exclusion, correction, accountability and changing provider.
+* **Rights, risks and safeguards:** Surveillance, coercion, exclusion, compulsory identity, correction, accountability and changing provider.
 * **Wider uses of identity:** Appointments, representation and withdrawal of authority, access to services and payments, age checks and online discussion.
 * **Identity and political governance:** Evidence for membership rules, overlapping electorates, delegation, ballot secrecy, disputed participation and voting costs.
 * **Identity and Web3 networks:** Pseudonyms, repeated claims, custodians and the evidence needed for different ways of distributing influence.
@@ -16,7 +16,7 @@
 * **Identity systems in practice:** National experience in Estonia and India, European wallets and Switzerland's e-ID.
 * **Evidence and open questions:** Which claims follow from the rules, what experience shows and which uncertainties could change the advice.
 * **Adoption and evaluation:** Changes a council or organisation can make independently and a worked advisory pilot with a separate election rehearsal.
-* **Background:** The development of civil records, official documents, credit histories and online identity.
+* **Background:** The development of civil records, official documents, credit histories and online identity, and the use of registers for persecution.
 * **Resources:** Related topics, definitions, evidence and further reading.
 
 ## What is not covered

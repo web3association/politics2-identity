@@ -14,7 +14,7 @@ That inference may be wrong. A journalist, interpreter and supporter could atten
 
 ## Can an anonymous post stay anonymous?
 
-Removing a name leaves the words. People repeat phrases, mention the same dog, describe the same journey to work. A patient investigator could always follow such clues for one person. Superintelligence can follow them for everyone at once.
+Removing a name leaves the words. People repeat phrases, mention the same dog, describe the same journey to work. A patient investigator could always follow such clues for one person. Superintelligence could follow them for a great many people at once.
 
 A [2026 study by Simon Lermen and colleagues](https://arxiv.org/abs/2602.16800) tested language models on matching pseudonymous accounts to the people behind them. In its strongest result the method found 68% of the matches, and 90% of the matches it proposed were correct. The best earlier method found almost none. People who had written more were much easier to identify. The tests used accounts already publicly linked to a person, or one person's history split in two. They do not measure how well the method finds someone who deliberately keeps two lives apart.
 

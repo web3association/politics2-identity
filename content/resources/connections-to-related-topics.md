@@ -17,6 +17,7 @@ A council can improve the evidence it accepts, a cooperative can limit purchasin
 
 ## Web3 Treasuries
 
+* [Contributors](https://docs.contributors.org) considers how networks recognise and pay for work. A [record of accepted work](../identity-reputation-and-collateral/records-of-work-and-a-reputation-that-travels.md) lets a contributor show that work elsewhere without asking the network each time.
 * [Treasuries](https://docs.web3treasuries.org) examines how control of shared funds passes between people. The [handover of a role](../identity-reputation-and-collateral/a-credential-for-a-role-and-its-term.md) has to end old permissions without losing earlier obligations.
 * [Governance](https://governance.web3treasuries.org) examines who should decide how a network spends its income. [Counting a contribution](../identity-and-web3-networks/unique-people-and-voting-power-in-web3.md) can require different evidence from counting people.
 

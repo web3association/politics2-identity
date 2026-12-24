@@ -37,7 +37,10 @@ Standard: the international standard for mobile driving licences.
 Specification for presenting selected claims from a credential.
 
 **[European Digital Identity Wallet Architecture and Reference Framework](https://digital-strategy.ec.europa.eu/en/library/european-digital-identity-wallet-architecture-and-reference-framework), European Commission**
-Specification for the architecture and interoperability of EU digital identity wallets.
+Specification for the architecture and interoperability of EU digital identity wallets. [Version 1.7](https://eu-digital-identity-wallet.github.io/eudi-doc-architecture-and-reference-framework/1.7.0/architecture-and-reference-framework-main) covers distribution through app shops and other routes.
+
+**[European Digital ID wallets are a gift to Google and Apple](https://waag.org/en/article/european-digital-id-wallets-are-gift-google-and-apple/), Waag**
+Argument: campaigners on how wallets can come to depend on phone platforms, with examples from the Netherlands and Italy.
 
 ## Uniqueness and Sybil resistance
 
@@ -49,6 +52,12 @@ Proposal: pseudonym parties for establishing unique online participants.
 
 **[A Flexible Design for Funding Public Goods](https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2019.3337) (2019), Vitalik Buterin, Zoë Hitzig and E. Glen Weyl**
 Proposal: quadratic funding, which depends on distinct participants.
+
+**[Personhood credentials: Artificial intelligence and the value of privacy-preserving tools to distinguish who is real online](https://arxiv.org/abs/2408.07892) (2024), Steven Adler and colleagues**
+Proposal: credentials limited to one per person from each issuer and presented under unlinkable pseudonyms.
+
+**[World(coin) must let Europeans comprehensively delete their data, under privacy order](https://techcrunch.com/2024/12/19/worldcoin-must-let-europeans-comprehensively-delete-their-data-under-privacy-order/) (2024), TechCrunch**
+News report on the Bavarian authority's order, the company's grounds for appeal and the suspension of enforcement. The [2025 judgment in Kenya](https://www.theblock.co/news/regulation/2025-05-06-kenya-court-rules-against-sam-altmans-world-orders-data-deletion-and-halts-biometrics-collection-353182) was reported by The Block.
 
 ## Voting, delegation and election costs
 
@@ -111,6 +120,27 @@ Primary source: federal legislation on electronic identity approved by referendu
 **[Electronic identity](https://www.fedpol.admin.ch/en/electronic-identity-e-id), Swiss Federal Office of Police**
 Implementation update, including the postponement of public issuance. The [referendum results](https://votations.admin.ch/details/2025-09-28?proposalId=6790) record the separate decision to approve the legislation.
 
+**[European Digital Identity Wallet tracker](https://eudi-wallet-tracker.igrant.io/) (2026), iGrant.io**
+A wallet supplier's record of progress in each country. The figures quoted were last updated on 11 December 2026.
+
+**[Beschreibung von bereichsspezifischen Personenkennzeichen](https://www.bundeskanzleramt.gv.at/agenda/digitalisierung/stammzahlenregisterbehoerde/bereichsspezifische-personenkennzeichen/beschreibung.html), Austrian Federal Chancellery**
+Official description, in German, of how sector-specific identifiers are derived and which authorities may hold them.
+
+**[Data tracker](https://e-estonia.com/data-tracker-build-citizen-trust/), e-Estonia**
+The government's own account of how residents can see which institutions looked at their records.
+
+**[Identity Documents Act](https://www.riigiteataja.ee/en/eli/512072016001/consolide), Republic of Estonia**
+Primary source for who must hold an identity card.
+
+**[New digital ID scheme to be rolled out across UK](https://www.gov.uk/government/news/new-digital-id-scheme-to-be-rolled-out-across-uk) (2025), UK government**
+Announcement of the later cancelled scheme. The [House of Commons Library briefing](https://commonslibrary.parliament.uk/research-briefings/cbp-10369/) and the [government's reply to the Home Affairs Committee](https://publications.parliament.uk/pa/cm5902/cmselect/cmhaff/660/report.html) record how it changed and ended in 2026.
+
+**[NIST Reports First Results From Age Estimation Software Evaluation](https://www.nist.gov/news-events/news/2024/05/nist-reports-first-results-age-estimation-software-evaluation) (2024), National Institute of Standards and Technology**
+Independent tests of estimating age from photographs, with errors reported by type of image and group.
+
+**[Discord data breach affects at least 70,000 users](https://techcrunch.com/2025/10/09/discord-suffers-data-breach-impacting-at-least-70000-users/) (2025), TechCrunch**
+News report on identity documents collected for age-related appeals.
+
 ## Qualifications and representation
 
 **[European Qualifications Passport for Refugees](https://www.coe.int/en/web/education/recognition-of-refugees-qualifications), Council of Europe**
@@ -118,6 +148,9 @@ Describes how an assessment can travel when documentation is incomplete and how 
 
 **[How to give someone you trust access to your online health services](https://www.nhs.uk/nhs-services/gps/health-services-for-someone-else-family-carer-access/give-someone-access-health-services/), NHS**
 An example of choosing the services someone may use while retaining one's own access.
+
+**[Make, register or end a lasting power of attorney](https://www.gov.uk/power-of-attorney), UK government**
+Official guidance for England and Wales on preparing for a loss of capacity, including [how the power ends](https://www.gov.uk/power-of-attorney/end).
 
 ## Reputation, collateral and lending
 
@@ -144,7 +177,16 @@ Research on the history of body measurement, fingerprinting and criminal identif
 **[Creditworthy: A History of Consumer Surveillance and Financial Identity in America](https://cup.columbia.edu/book/creditworthy/9780231216630/) (2017), Josh Lauer**
 Research on the growth of credit bureaus, credit scoring and financial identity.
 
+**[The Dark Side of Numbers](https://www.jstor.org/stable/40971467) (2001), William Seltzer and Margo Anderson**
+Research on the use of population data in human rights abuses, including the Netherlands and Rwanda, and on possible safeguards.
+
+**[New Evidence that Biometric Data Systems Imperil Afghans](https://www.hrw.org/news/2022/03/30/new-evidence-biometric-data-systems-imperil-afghans) (2022), Human Rights Watch**
+Investigation of systems built with foreign support that came under Taliban control in 2021.
+
 ## Superintelligence
 
 **[Identity Proofing and Enrollment](https://pages.nist.gov/800-63-4/sp800-63a.html) (2025), National Institute of Standards and Technology**
 Describes requirements for identity proofing. The advisory consultation uses invented detection rates.
+
+**[Large-scale online deanonymization with LLMs](https://arxiv.org/abs/2602.16800) (2026), Simon Lermen and colleagues**
+Research on matching pseudonymous accounts from their writing. It tests accounts already linked to a person or one history split in two.

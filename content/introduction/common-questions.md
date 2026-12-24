@@ -12,6 +12,14 @@ For an idea anyone can check, usually no. Use a pseudonym where you want to retu
 
 No. A clerk, letter, existing register or witness may be enough. A biometric comparison can help find a possible duplicate and still leave a disputed match. Test [whether an independent route works](../rights-risks-and-safeguards/exclusion-fraud-and-coercion-in-practice.md) for someone without a phone, a fixed address or a trusted helper.
 
+## Should everyone have to have a digital identity?
+
+The law may need you to prove a fact, such as a right to work. That does not mean it needs one particular app. Governments can have a duty to offer a digital identity while services keep a duty to accept something else. A requirement could be justified after choice had been tried and a single format would fix a serious problem that remained. See [the case for and against compulsion](../rights-risks-and-safeguards/should-a-digital-identity-be-compulsory.md).
+
+## Why not give everyone one number?
+
+One number makes it easy to match records, including records that were meant to stay apart. It suits a single field such as health care, where a failed match could injure someone. Across every service it helps anyone who wants to build a profile. Austria shows how [separate numbers for each sector](../self-sovereign-identity/counting-each-person-once.md#why-not-give-everyone-one-number) can still count each person once.
+
 ## Who decides whether my evidence counts?
 
 The responsible institution applies the rule for that decision, within its powers. Publish the rule, the evidence accepted and an independent way to challenge a refusal. [Who governs the system?](../rights-risks-and-safeguards/who-governs-the-identity-system.md) explains how one issuer could otherwise control access.
@@ -19,6 +27,10 @@ The responsible institution applies the rule for that decision, within its power
 ## Can the issuer or the state see where I use a credential?
 
 Sometimes. A card checked locally may give the issuer no information about where it was presented. A live enquiry, a common wallet supplier or a request for help can leave records. Ask what the people involved could learn [by combining those records](../superintelligence-and-identity/inference-across-services.md).
+
+## Could an anonymous comment be traced back to me?
+
+Possibly. A service can leave out your name, but your writing may resemble other things you have posted, and superintelligence makes such comparisons cheap. A single comment without an account is harder to connect than a long history under one pseudonym. For a serious risk, such as reporting an employer, ask for a confidential conversation. See [what anonymity can promise](../superintelligence-and-identity/inference-across-services.md#can-an-anonymous-post-stay-anonymous).
 
 ## Does one wallet mean one person?
 

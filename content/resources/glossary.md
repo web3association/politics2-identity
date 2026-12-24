@@ -28,12 +28,14 @@ These terms distinguish what a person can show, what another party can conclude 
 | Mandate | Permission to perform specified actions on someone's behalf. It may be recorded on paper, in a service or in a credential. |
 | Mandate credential | A record of a grant of authority. Check whether it still applies and which actions it permits. |
 | Nullifier | A code used to detect repeated use of the same underlying evidence for a particular purpose. [One count per person](../self-sovereign-identity/counting-each-person-once.md) requires additional checks. |
+| Personhood credential | A credential intended to show that its holder is a person, from an issuer that limits how many each person can have. |
 | Proof of personhood | Evidence that a participant is a person. Where each person counts once, [uniqueness within that decision](../superintelligence-and-identity/proof-of-personhood.md) and eligibility also need checking. |
 | Provisional ballot | A ballot received before eligibility or priority is settled. The procedure must protect the choice while deciding whether to count it. |
 | Pseudonym | A consistent name that need not be someone's legal name, such as a long-standing username on a forum. |
 | Reputation | What others believe about someone's reliability, based on their record, such as reviews from past clients. |
 | Revocation | Cancelling a credential before it expires, such as after a phone is stolen. |
 | Role credential | Evidence of appointment and its terms. A past appointment can be relevant to experience after the power to act has ended. |
+| Sector-specific identifier | A different number for the same person in each field, such as health or tax, so that records from two fields cannot simply be matched. |
 | Selective disclosure | Showing selected fields, such as the district on a residency credential, while keeping others private. |
 | Self-sovereign identity | An approach in which people hold their own credentials and present them directly to verifiers. |
 | Superintelligence | Advanced capabilities used here for tasks such as translation, comparing records and acting on instructions at a speed and scale beyond unaided human ability. |
