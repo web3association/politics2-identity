@@ -20,26 +20,27 @@ Each decision has a different electorate, and a person can be inside one and out
 
 ## Who sets the rule
 
-The community making a decision should normally set its own membership rule, within limits that protect everyone. Nationalism describes how communities may define membership in civic, cultural or ancestral terms. The Law pages set out the protections everyone keeps whatever the rule, such as a fair hearing and equal protection from violence and fraud.
+The community making a decision should normally set its own membership rule, within limits that protect everyone. Nationalism describes how communities may define membership in civic, cultural or ancestral terms. The [Law documentation](https://law.politics2.org) sets out the protections everyone keeps whatever the rule, such as a fair hearing and equal protection from violence and fraud.
 
 The rule should be published before the vote, written in terms that can be checked, and applied the same way to everyone it covers.
 
-## Proving eligibility with a credential
+## What does the rule require?
 
-Once the rule is set, a credential lets each eligible person prove that they meet it without the voting system keeping a list of names:
+Suppose only people resident in the ward on 1 May, aged at least 16 on polling day, may vote. Alice moves on 2 May. A perfectly accurate credential showing her new address today answers the wrong question. Someone who has since moved away may still qualify under this rule. A person who turns 16 between the two dates may also qualify.
 
-1. **The body that already holds the fact issues a credential.** The council for residence, the state for citizenship, an organisation for membership.
-2. **For each decision, the voter proves that they meet the rule.** They also produce a code unique to them and to that decision, as [counting each person once](../self-sovereign-identity/counting-each-person-once.md) explains.
-3. **The voting system accepts one ballot per code.** It learns that an eligible person voted once, and nothing more.
+1. Publish the dates, the area and the evidence accepted for each fact. Check whether the authority can lawfully use the records proposed.
+2. Let people inspect their entry privately. Allow [alternative evidence](../understanding-identity/proving-a-fact-for-the-first-time.md) and resolve duplicate entries, including across wards.
+3. Authorise participation once per entitlement. A [decision-specific code](../self-sovereign-identity/counting-each-person-once.md) may help, provided replacements, postal responses and desk submissions are reconciled.
+4. Keep eligibility records apart from the ballot. Define [which instruction counts](direct-voting-and-delegating-voting-power.md) if someone changes a vote or cancels a delegation.
 
-The same credential can serve many decisions with different rules, provided each rule can be stated in terms the credential proves, such as residence in a ward, residence in a region for at least six months, or citizenship at 16 or over.
+An ordinary marked register at a polling station may already meet the need. A credential can reduce what staff learn or save a journey in some settings. Neither method can guarantee secrecy if timestamps, assistance logs or small-group results disclose the choice.
 
 ## Overlapping memberships and people across a boundary
 
-* **Overlap.** A resident of a town is also a resident of its region and a citizen of the nation. Each level runs its own decisions, and the credential proves membership of each.
+* **Overlap.** A town resident may qualify for the region's poll and lack citizenship of the country. A citizen abroad may qualify nationally while having no local vote. Verify each relevant fact separately.
 * **People across a boundary.** A commuter who lives outside a town but works in it is affected by its parking rules. Some decisions may give such people a voice, through a consultation open to residents and registered workers, or a separate advisory vote. Employers could issue the credential showing that someone works in the town.
 * **Minorities.** A decision that falls mainly on a minority within the area, such as a language community, may need extra protection: a required consultation, a higher threshold or a right of appeal.
 
 ## Appealing in time
 
-A person left off the roll needs to find out and correct it before the vote, not after. That needs a way for each person to check their own eligibility privately, a deadline for corrections that falls before voting opens, and a fallback such as a provisional vote that is counted once eligibility is confirmed. [When a decision is wrong](../rights-risks-and-safeguards/errors-appeals-and-redress.md) covers the process in full.
+A person left off the roll needs to find out and correct it before the vote, not after. That needs a way for each person to check their own eligibility privately, an early correction period and a procedure for errors discovered while voting is open. Where authorised, receive a provisional ballot before closing and decide whether to count it without seeing the choice. [When a decision is wrong](../rights-risks-and-safeguards/errors-appeals-and-redress.md) covers the process in full.

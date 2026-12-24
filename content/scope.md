@@ -2,25 +2,26 @@
 
 ## What is covered
 
-* **Introduction:** The argument in brief, a simple worked example and short answers to common questions.
-* **Understanding identity:** Identity distinguished from identification, authentication and authorisation, and the kinds of identity and belonging people hold.
-* **Identity in the digital era:** How identity moved online, why online identity is difficult, and what bots and AI agents change.
-* **Types of identity system:** Central registers, federated sign-in, credentials people hold themselves and community vouching compared.
-* **Self-sovereign identity:** How credentials work, proving one fact while disclosing less, counting each person once, and recovery, expiry, revocation and correction.
-* **Identity and political governance:** Who can vote in which decisions, local and regional choice within a nation, delegation, ballot secrecy and the cost of voting.
-* **Identity and Web3 networks:** Sybil attacks, wallets and pseudonyms, and voting power in Web3.
-* **Identity, reputation and collateral:** Credentials for roles and their terms, records of work, trust networks, identity as collateral, smaller deposits, capped guarantees and accountability without a social credit system.
-* **Wider uses of identity:** Public services, acting with authority on behalf of others, and online communities.
-* **Rights, risks and safeguards:** Privacy, exclusion, fraud, errors, appeals and who governs the identity system.
-* **Adoption and evaluation:** Routes to adoption and a worked pilot from first credential to a regional vote.
-* **Identity systems in practice:** National e-ID in Estonia and India, and credential wallets in the European Union and Switzerland.
-* **Evidence and open questions:** What the evidence establishes, what remains uncertain and what would count against each claim.
-* **Background:** A short history of identity and identification.
-* **Resources:** Connections to related topics, a glossary, and sources and further reading.
+* **Introduction:** What a resident needs to show to offer an idea, count as a supporter or cast a secret ballot.
+* **Understanding identity:** Recognition, belonging, trust and establishing a fact for the first time.
+* **Identity in the digital era:** Accounts, impersonation, human participation and authorised assistance.
+* **Types of identity system:** Registers, shared sign-in, evidence people carry and community vouching tested on the same decisions, one service at a time and together.
+* **Self-sovereign identity:** Holding credentials, disclosing selected facts, preventing duplicate claims, recovering access and deciding when reuse helps.
+* **Rights, risks and safeguards:** Surveillance, coercion, exclusion, compulsory identity, correction, accountability and changing provider.
+* **Wider uses of identity:** Appointments, representation and withdrawal of authority, access to services and payments, age checks and online discussion.
+* **Identity and political governance:** Evidence for membership rules, overlapping electorates, delegation, ballot secrecy, disputed participation and voting costs.
+* **Identity and Web3 networks:** Pseudonyms, repeated claims, custodians and the evidence needed for different ways of distributing influence.
+* **Identity, reputation and collateral:** Portable qualifications, work and commitments, references, deposits, guarantees and limits on the use of records.
+* **Superintelligence:** Convincing imitation, assistance, simultaneous commitments, inference across services, false accusations and recovery during prolonged disruption.
+* **Identity systems in practice:** National experience in Estonia and India, European wallets and Switzerland's e-ID.
+* **Evidence and open questions:** Which claims follow from the rules, what experience shows and which uncertainties could change the advice.
+* **Adoption and evaluation:** Changes a council or organisation can make independently and a worked advisory pilot with a separate election rehearsal.
+* **Background:** The development of civil records, official documents, credit histories and online identity, and the use of registers for persecution.
+* **Resources:** Related topics, definitions, evidence and further reading.
 
 ## What is not covered
 
-* How voting power should be allocated in Web3 networks, which voting methods to use and how delegation should be designed. These are covered in [Governance](https://governance.web3treasuries.org).
-* Cryptography in technical depth, recommendations of particular products or vendors, and legal advice.
-* How ancestry or cultural membership should be verified. That belongs to the communities concerned and is discussed in [Nationalism](https://docs.nationalism.io).
-* How money and tax should be designed, covered in [Money](https://money.economy2.org) and [Tax](https://tax.economy2.org).
+* Which political community should govern a territory or how it should define national membership. [Nationalism](https://docs.nationalism.io) compares those choices.
+* The full case for who ought to participate, how much weight each voice should carry and which voting method to use. See [Governance](https://governance.politics2.org) and [Web3 Treasuries Governance](https://governance.web3treasuries.org).
+* A general theory of legal responsibility, remedies or financial systems. See [Law](https://law.politics2.org), [Money](https://money.economy2.org) and [Tax](https://tax.economy2.org).
+* Product recommendations, detailed cryptographic implementation, legal advice or rules for any particular election.

@@ -18,7 +18,7 @@ Deposits and collateral protect lenders, landlords and service providers against
 
 Alice applies for a tenancy with two kinds of evidence: a former landlord's reference saying that she paid rent on time and left the flat in good condition, and evidence of good professional work, in the form of her role credential and members' reviews.
 
-The first is directly relevant, because it concerns the same kind of obligation. The second shows that she is diligent and was paid, which may suggest she can afford the rent, but says little about how she treats a property. A landlord should give the first more weight. The same holds everywhere: a professional reputation is different evidence from a financial track record, and neither is a guarantee.
+The first is directly relevant, because it concerns the same kind of obligation. The appointment shows that members chose her. They might have appointed her to an unpaid role. Even a favourable review of her diligence says little about property damage. A landlord should give the first more weight. The same holds everywhere: a professional reputation is different evidence from a financial track record, and neither is a guarantee.
 
 ## Assessing a record
 
@@ -34,4 +34,12 @@ People with no record should not be refused outright. Options include a standard
 
 ## Residents' deposits and visitors' bonds
 
-Where a community asks for a deposit against the use of local services, residents with a known record might hold a smaller deposit than visitors with none, who would post a bond returned when they leave. This balances welcome against protection, but it must not become a way to exclude outsiders. Any difference should reflect risk, be published and be open to challenge.
+A community considering a bond for visitors should establish what loss it expects, whether residents impose the same cost and what evidence could justify a different amount. Compare a fee for actual use, insurance and collection after use. If the community already funds the service and another visitor adds little cost, requiring a bond may exclude people for little benefit. Any right to a refund must survive a change of account.
+
+## What is the extra exposure?
+
+Suppose a landlord is considering £400 instead of £500. For an agreed loss of £250 either cash deposit suffices. At £460 the smaller deposit leaves £60 to recover. At £700 it leaves £300 to recover, compared with £200 under the larger deposit. The additional amount exposed by the change is at most £100 per tenancy. How often losses enter that range, and how much can be recovered later, determine its expected cost.
+
+Alice retains £100 of usable cash. That is a gain in liquidity, not £100 of new income. Compare the value of that access with added losses, collection costs and time spent checking references. Compare an initial £500 falling to £400 after six months of agreed checks with £400 from the start. The first option still excludes someone unable to find £500 on moving day.
+
+A [capped promise](vouching-and-communal-collateral.md) may shift the risk to a friend. A pooled fund could spread it, with fees and possible limits on claims. Publish acceptances, losses after recovery, fees, complaints and outcomes for applicants without existing connections. If smaller deposits work just as well without references, remove the unnecessary check.

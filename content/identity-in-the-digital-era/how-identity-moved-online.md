@@ -12,9 +12,9 @@ For most of history, identity was checked face to face. A shopkeeper recognised 
 
 * **Usernames and passwords.** Early online services gave each user an account protected by a password. Every service kept its own records, and people accumulated dozens of accounts, many sharing the same password.
 * **Platform logins.** From the late 2000s, large platforms offered to sign people in to other services, so that one account could unlock many. This was convenient, but it made a few companies the gatekeepers of online identity. [Centralised and federated identity](../types-of-identity-system/centralised-and-federated-identity.md) compares the two approaches.
-* **Identity checks for finance.** Banks and payment firms must verify their customers' identities under anti-money-laundering rules, known as know-your-customer or KYC checks. Online, this usually means uploading a photo of a passport and a selfie, checked by a specialist firm.
+* **Identity checks for finance.** Where financial rules require evidence of a customer's identity, providers may check documents in person or use a specialist online service. Check what the provider must retain before promising that no copies will be kept.
 * **National electronic identity.** Some countries issue digital identities that work across public and private services. Estonia's, issued since 2002, is used for everything from tax returns to voting, as [national e-ID in practice](../identity-systems-in-practice/estonia-and-india.md) describes.
-* **Persistent pseudonyms and wallets.** Online communities, open-source projects and Web3 networks let people build a reputation under a consistent name that need not be their legal one. A Web3 wallet is a set of cryptographic keys that can sign messages and hold assets, without any company issuing it.
+* **Persistent pseudonyms and wallets.** Online communities, open-source projects and Web3 networks let people build a reputation under a consistent name that need not be their legal one. A [Web3 wallet](../identity-and-web3-networks/wallets-pseudonyms-and-a-defensible-identity.md) can let someone manage assets and sign messages without having to obtain an account from a company.
 
 ## The internet had no identity layer
 
@@ -24,7 +24,7 @@ In 2005 Kim Cameron, then Microsoft's chief architect of identity, argued in his
 
 ## Many accounts, the same facts proved again
 
-The result is a paradox. A typical person has more digital accounts than ever, yet must prove the same facts from scratch again and again: name and address to a new bank, age to a new website, qualifications to a new employer, the right to rent to a new landlord. Each check costs time and money, and each copy of the evidence is another place it can leak from.
+The result is a recurring expense. Someone with a dozen accounts may still have to prove the same facts from scratch again and again: name and address to a new bank, age to a new website, qualifications to a new employer, the right to rent to a new landlord. Each check costs time and money, and each copy of the evidence is another place it can leak from.
 
 ## What became easier, and what became harder
 
@@ -37,3 +37,9 @@ The result is a paradox. A typical person has more digital accounts than ever, y
 | Scale    | One check can serve millions of people  | One breach can expose millions of people                     |
 
 The challenge for any better system is to keep what became easier while reducing what became harder. [Why online identity is difficult](why-online-identity-is-difficult.md) looks at the problems in more detail.
+
+## When a sign-in service closes
+
+[GOV.UK Verify closed](https://www.gov.uk/government/publications/introducing-govuk-verify/introducing-govuk-verify). Consider what a change of this kind requires from a benefits service. It still owes decisions on earlier applications. A claimant needs access to a pending appeal, evidence of when it was filed and a way to give new instructions. Offering a new sign-in button solves only the next visit.
+
+Before migration, reconcile pending cases with each service, give people a receipt they can keep and fund an alternative for anyone unable to use the replacement. Compare a switch planned months ahead with [the sudden loss of a supplier](../rights-risks-and-safeguards/who-governs-the-identity-system.md).

@@ -1,43 +1,69 @@
 ---
-description: >-
-  Short answers to the questions most often raised, with links to the pages that
-  explain each point in full.
+description: "Common questions about privacy, proof, representation and access."
 ---
 
 # Common questions
 
-## Is this a social credit system?
+## Do I have to give my name?
 
-No. A social credit system combines records from many parts of life into a judgement that one authority uses to grant or withhold opportunities. The proposals here go the other way: credentials limited to one purpose, no central score, no sharing between uses without the person's consent, records that expire, and a right to contest any record. See [accountability without a social credit system](../identity-reputation-and-collateral/accountability-without-a-social-credit-system.md).
+For an idea anyone can check, usually no. Use a pseudonym where you want to return to a conversation. When eligibility matters, ask whether you can show just the relevant fact to the party that needs it. A name may be justified where someone must answer for an obligation or a particular law requires it. See [the case of a worker reporting a problem](../self-sovereign-identity/proving-one-fact-while-disclosing-less.md).
 
-## Can I take part under a pseudonym?
+## Does everyone need a wallet, a smartphone or a biometric check?
 
-Often, yes. Many decisions need to know that someone is eligible, or has not taken part already, but not who they are. A pseudonym can also build a track record of its own, as many open-source contributors have shown. Some decisions, such as a payment that must be reported for tax, do need a legal identity, but only the party that needs it should see it. See [proving one fact while disclosing less](../self-sovereign-identity/proving-one-fact-while-disclosing-less.md) and [wallets, pseudonyms and a defensible identity](../identity-and-web3-networks/wallets-pseudonyms-and-a-defensible-identity.md).
+No. A clerk, letter, existing register or witness may be enough. A biometric comparison can help find a possible duplicate and still leave a disputed match. Test [whether an independent route works](../rights-risks-and-safeguards/exclusion-fraud-and-coercion-in-practice.md) for someone without a phone, a fixed address or a trusted helper.
 
-## Do I need biometrics or a smartphone?
+## Should everyone have to have a digital identity?
 
-Neither should be required. Biometrics are one way of showing that someone is a unique person, alongside document checks, in-person enrolment and vouching, and each has costs. A credential can be held on a card or presented with help at a council office. A system that makes a phone the only way to vote or claim a service shuts out people who cannot use one. See [counting each person once](../self-sovereign-identity/counting-each-person-once.md) and [exclusion, fraud and coercion in practice](../rights-risks-and-safeguards/exclusion-fraud-and-coercion-in-practice.md).
+The law may need you to prove a fact, such as a right to work. That does not mean it needs one particular app. Governments can have a duty to offer a digital identity while services keep a duty to accept something else. A requirement could be justified after choice had been tried and a single format would fix a serious problem that remained. See [the case for and against compulsion](../rights-risks-and-safeguards/should-a-digital-identity-be-compulsory.md).
+
+## Why not give everyone one number?
+
+One number makes it easy to match records, including records that were meant to stay apart. It suits a single field such as health care, where a failed match could injure someone. Across every service it helps anyone who wants to build a profile. Austria shows how [separate numbers for each sector](../self-sovereign-identity/counting-each-person-once.md#why-not-give-everyone-one-number) can still count each person once.
+
+## Who decides whether my evidence counts?
+
+The responsible institution applies the rule for that decision, within its powers. Publish the rule, the evidence accepted and an independent way to challenge a refusal. [Who governs the system?](../rights-risks-and-safeguards/who-governs-the-identity-system.md) explains how one issuer could otherwise control access.
 
 ## Can the issuer or the state see where I use a credential?
 
-It depends on how the system is built. In a well-designed system the issuer signs a credential once and the holder presents it without contacting the issuer, so the issuer does not learn where it is used. Some systems check back with the issuer every time, and some proofs can be linked across services. These are design choices, and they should be made openly. See [privacy, surveillance and uses people did not agree to](../rights-risks-and-safeguards/privacy-and-surveillance.md).
+Sometimes. A card checked locally may give the issuer no information about where it was presented. A live enquiry, a common wallet supplier or a request for help can leave records. Ask what the people involved could learn [by combining those records](../superintelligence-and-identity/inference-across-services.md).
 
-## Does a wallet prove I am one person?
+## Could an anonymous comment be traced back to me?
 
-No. A wallet signature proves control of a key. One person can hold many wallets, and one wallet can be shared or sold. Showing that a wallet belongs to a unique person needs separate evidence. See [wallets, pseudonyms and a defensible identity](../identity-and-web3-networks/wallets-pseudonyms-and-a-defensible-identity.md).
+Possibly. A service can leave out your name, but your writing may resemble other things you have posted, and superintelligence makes such comparisons cheap. A single comment without an account is harder to connect than a long history under one pseudonym. For a serious risk, such as reporting an employer, ask for a confidential conversation. See [what anonymity can promise](../superintelligence-and-identity/inference-across-services.md#can-an-anonymous-post-stay-anonymous).
 
-## Who decides which credentials count?
+## Does one wallet mean one person?
 
-Each community decides for its own decisions. A council decides what evidence of residence it accepts for a local vote, an organisation decides which role credentials it recognises, and a landlord decides whether a reference and a guarantee are enough. Shared rules are still needed for recognising issuers and correcting errors. See [who governs the identity system?](../rights-risks-and-safeguards/who-governs-the-identity-system.md)
+No. A person can have several wallets, a family can share one and a custodian can act for many people. A valid signature alone leaves open [who authorised an action](../identity-and-web3-networks/wallets-pseudonyms-and-a-defensible-identity.md). Where each person counts once, check the underlying entitlement and any earlier use.
 
-## What if I lose my credential, move house or have no conventional proof of address?
+## Can I be counted once and still change my vote?
 
-Losing a phone should mean a delay, not a lost right. A credential can be reissued after the issuer checks the holder again, and the old one is revoked so it cannot be used twice. Moving house means a new residency credential and the old one expiring. People without a conventional proof of address, such as those in temporary accommodation, need other routes, such as a letter from a support worker or an in-person check. See [recovery, expiry, revocation and correction](../self-sovereign-identity/recovery-expiry-revocation-and-correction.md).
+Yes, if the rules allow a later instruction to replace an earlier one. The authority must know [which instruction prevails](../identity-and-political-governance/direct-voting-and-delegating-voting-power.md) across voting routes and keep the choice secret. If the first choice has already become irrevocably anonymous, it may be impossible to withdraw it individually. Set the rule before voting begins.
+
+## What if I move or lose my phone just before a deadline?
+
+A move can change which facts are true. Losing a phone changes access to the evidence. Ask for a check against the relevant date, preserve any earlier participation and use a provisional procedure where available. [Recovery](../self-sovereign-identity/recovery-expiry-revocation-and-correction.md) covers an individual loss and the failure of many credentials together.
+
+## Can someone help me without taking over?
+
+They can explain or prepare a form while you retain the final decision. If you want someone to act, specify the task, time and limits and keep an independent way to stop them. That applies to [people](../wider-uses-of-identity/giving-and-withdrawing-authority.md) and [agents using superintelligence](../superintelligence-and-identity/agent-authority.md). Permission to explain a ballot grants no vote.
+
+## How does a new community know what my qualification means?
+
+It may be able to verify the award and still need to assess the course or current skills. Ask what evidence is missing and whether a practical assessment would settle it. [Mina's example](../identity-reputation-and-collateral/what-travels-between-communities.md) also follows an unpaid claim after she moves.
+
+## Could this turn into a social credit system?
+
+Yes. A series of services can use the same disputed information to exclude someone even without a central score. Limit reuse, let people challenge inferences and ask whether someone who declines can still obtain work, housing or a public service on reasonable terms. See [accountability across services](../identity-reputation-and-collateral/accountability-without-a-social-credit-system.md).
 
 ## What if someone makes a false claim about me?
 
-A record should show who made each claim, so a false one can be traced and challenged. Anyone affected by a decision should be told about it, see the evidence, and have errors corrected by someone independent in time for it to matter. See [when a decision is wrong: errors, appeals and redress](../rights-risks-and-safeguards/errors-appeals-and-redress.md).
+Ask for the basis of the decision and a chance to answer it. An independent reviewer needs power to correct mistakes and [reopen decisions that relied on them](../rights-risks-and-safeguards/errors-appeals-and-redress.md). A witness may also need protection against retaliation.
 
-## Would every Web3 network have to use one person, one vote?
+## Would every Web3 network need one person, one vote?
 
-No. [Governance](https://governance.web3treasuries.org) favours voting power based on the tax people pay to a network, because people can leave a network easily and equal votes per account invite fake accounts. Tax-based voting power also avoids having to show that each account belongs to a distinct person, which nobody can yet do across a global network at reasonable cost. See [unique people and voting power in Web3](../identity-and-web3-networks/unique-people-and-voting-power-in-web3.md).
+No. A proportional share of a payment and an equal voice for each member need different evidence. Someone disputing a payment should have a route to a fair hearing even if their voting weight depends on it. See [voting power on open networks](../identity-and-web3-networks/unique-people-and-voting-power-in-web3.md).
+
+## What if ordinary digital evidence becomes unreliable for a long time?
+
+A clerk can hear independent evidence and issue a dated finding. Another office using a copy of the disputed record adds little. [Alice's case during a prolonged disruption](../superintelligence-and-identity/p-versus-np-and-control-of-identity.md) compares the staff needed, the privacy of the alternatives and the conditions for returning to digital checks.

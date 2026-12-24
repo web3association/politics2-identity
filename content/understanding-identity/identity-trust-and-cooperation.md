@@ -6,7 +6,7 @@ description: >-
 
 # Identity, trust and cooperation
 
-Cooperation is easy among people who know one another and hard among strangers. Identity does much of the work of bridging the gap. It lets people recognise each other over time, remember who kept their word and hold someone to a promise.
+A stranger at a market can exchange fruit for cash without either party knowing the other's name. Ask the seller to deliver next week after being paid today and the buyer has a new problem. How could they find the seller again if the fruit never arrives? A regular stall, a trading name and an enforceable receipt might be enough. A buyer who cannot trace the seller could instead pay on delivery. The purpose of identification depends partly on the terms of the exchange.
 
 ## What each source of trust contributes
 
@@ -18,11 +18,11 @@ Most real trust combines all three. A tenant may be accepted because a letting a
 
 ## Small communities and societies of strangers
 
-In a village where everyone knows everyone, identity is rarely written down. Reputation is common knowledge, and someone who cheats is soon known for it. The same closeness that sustains trust can also be oppressive: everyone knows everyone's business, and a reputation once damaged is hard to repair.
+In a small village neighbours may recognise each other without consulting records. Word of a broken promise can travel quickly. The same closeness that sustains trust can also be oppressive: everyone knows everyone's business, and a reputation once damaged is hard to repair.
 
 Large societies cannot rely on personal knowledge. They developed records instead: parish registers, passports, credit files and, more recently, online accounts. Each record extended trust to strangers at a cost, by giving whoever kept it power over the people in it. [A short history of identity and identification](../background/a-short-history-of-identity-and-identification.md) traces how that trade has played out.
 
-The proposals in these pages try to keep the reach of records while returning some of the control to the people they describe.
+A university can give a graduate a certificate to use with many employers. If each employer must ask the university about every application, it gains a record of the graduate's search for work. The same award can therefore be recognised under very different privacy arrangements.
 
 ## Whose word counts
 
@@ -32,6 +32,6 @@ Newcomers face a particular problem. Someone who has just moved, just left schoo
 
 ## People whose lives are poorly documented
 
-Not everyone can prove who they are. The World Bank's Identification for Development initiative estimated in 2021 that about 850 million people worldwide had no official identification, most of them in low-income countries. Many more have documents that are incomplete, inconsistent or hard to use: a birth certificate with a misspelt name, no fixed address, or records held in a country they have fled.
+The [World Bank's 2025 dataset](https://id4d.worldbank.org/global-dataset) estimates that about 800 million people lacked official identification in 2024. At least 2.8 billion lacked access to a government-recognised digital identity for online transactions. The second figure counts the population of countries without a working national system, so it leaves out people elsewhere who have a system they cannot use. The groups overlap. Some people need a first record. Others already have a document but cannot use it online.
 
-People in this position often need public services most, and identity systems fail them most often. Any proposal for identity should be tested against their situation first. [Exclusion, fraud and coercion in practice](../rights-risks-and-safeguards/exclusion-fraud-and-coercion-in-practice.md) follows four such cases.
+A person who changes their name, loses papers when fleeing a country or lives in temporary accommodation may have evidence that the receiving institution cannot interpret. [Nadia's claim to live above a shop](proving-a-fact-for-the-first-time.md) shows how to investigate the fact without giving a landlord or neighbour control over it.

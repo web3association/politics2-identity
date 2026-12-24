@@ -1,25 +1,30 @@
 ---
 description: >-
-  What a wallet signature proves, why one person may hold many wallets, and what
+  What a wallet signature can establish, why one person may hold many wallets, and what
   makes an identity hard to fake and hard to take away.
 ---
 
 # Wallets, pseudonyms and a defensible identity
 
-A wallet is the basic unit of identity on a Web3 network, and it is easy to misunderstand. A wallet signature proves something precise and limited, and most uses of identity need more.
+A supplier receives an order signed through Alice's wallet. Has Alice agreed to buy the goods? The supplier needs to know how the wallet is controlled and what she allowed anyone else to do.
 
-## What a wallet signature proves
+## What can a wallet signature establish?
 
-A wallet is a pair of cryptographic keys. Signing a message with the private key proves that whoever signed holds that key at that moment. It does not prove:
+A wallet lets someone manage credentials and approve instructions. In a simple wallet, when the signing and checking methods are reliable, a valid signature is evidence that the corresponding private key was used to sign that message. Alice may sign directly, use a custodian or share control with other people. Several approvals may be required.
 
-* who holds the key;
-* that the holder is a person rather than a program;
-* that the holder has only one wallet;
-* that the key has not been shared, sold or stolen.
+Even when the check works, the supplier still needs answers to several questions.
+
+* Who controlled the wallet at the time?
+* Did a person or a program act?
+* Could the same person be using several wallets?
+* Could someone have shared, sold or stolen the key?
+* Was this purchase within a [mandate that still applied](../superintelligence-and-identity/agent-authority.md)?
+
+If a whole class of signatures comes into doubt, asking for another signature of the same kind may settle nothing. Allow the holder to [challenge the order and restore access](../self-sovereign-identity/recovery-expiry-revocation-and-correction.md) using independent evidence. A failure to confirm an order also leaves open whether an honest supplier has already acted on it.
 
 ## One person, many wallets
 
-People have good reasons to hold several wallets: one for savings, one for everyday spending, one for each network they use, and some for privacy. Treating each wallet as a separate person is a mistake, and so is assuming that someone with several wallets is cheating. What matters is whether a decision counts people or holdings. A vote weighted by tax paid can add up the contributions of all a person's wallets, so splitting holdings across wallets gains nothing.
+People have good reasons to hold several wallets: one for savings, one for everyday spending, one for each network they use, and some for privacy. Treating each wallet as a separate person is a mistake, and so is assuming that someone with several wallets is cheating. What matters is whether a decision counts people or holdings. A vote weighted by tax paid can add up the contributions of all a person's wallets, so dividing the same payment gains nothing if each unit counts once at the same rate. A minimum weight per account changes that result.
 
 ## Returning participants, distinct people and representatives
 
@@ -31,23 +36,29 @@ People have good reasons to hold several wallets: one for savings, one for every
 
 ## A defensible identity
 
-A defensible identity is one that holds up when challenged. In practical terms it is:
+A defensible identity is one that holds up when challenged. Apply five tests.
 
-* **Hard to impersonate.** Others cannot use it without the holder's keys, and the keys are protected.
-* **Hard to take away.** No single platform or issuer can delete it, because credentials from many sources support it.
+* **Hard to impersonate.** Someone who controls one device should still have to establish their authority before taking over the identity or transferring important rights.
+* **Hard to take away.** Independent issuers can preserve different parts of a history. Check whether losing a single provider would still make the whole history unusable.
 * **Recoverable.** Losing a device does not mean losing the identity, as [recovery, expiry, revocation and correction](../self-sovereign-identity/recovery-expiry-revocation-and-correction.md) describes.
 * **Portable.** It works across networks and services.
 * **Able to build a credible history.** Attestations and records accumulate over time.
 
-Non-transferable credentials, sometimes called soulbound tokens on Web3 networks, are one tool. They record facts about a holder that cannot be sold to someone else. They need care, because a public and permanent record can follow someone in ways they did not choose, as [accountability without a social credit system](../identity-reputation-and-collateral/accountability-without-a-social-credit-system.md) discusses.
+Non-transferable credentials, sometimes called soulbound tokens on Web3 networks, are one tool. The network can restrict transfer of the record between addresses. Whoever controls an address might still lend access, sell control or act for someone else. They need care, because a public and permanent record can follow someone in ways they did not choose, as [accountability without a social credit system](../identity-reputation-and-collateral/accountability-without-a-social-credit-system.md) discusses.
 
 ## When a network needs evidence behind a pseudonym
 
-A pseudonym is enough for most participation. A network needs more when it is:
+A pseudonym is enough for most participation. Ask for further evidence only where the decision requires it.
 
-* paying someone, where tax law requires a legal identity;
-* counting people rather than holdings, where it needs proof of uniqueness;
-* giving someone authority over shared funds, where it needs accountability;
-* resolving a dispute, where someone may need to be identified to a court.
+* When paying someone, establish a legal identity where tax law requires it.
+* When counting members, check each entitlement once.
+* When granting access to shared funds, specify who answers for the spending.
+* When resolving a dispute, someone may need to be identified to a court.
 
-In each case the evidence should go only to the party that needs it, and the pseudonym can stay public. Private transactions can keep payment details hidden from everyone except those entitled to see them.
+In each case the evidence should go only to the party that needs it, and the pseudonym can stay public. A payment may still identify someone if the amount, date and purpose are distinctive. Check what the parties can [learn by combining records](../self-sovereign-identity/proving-one-fact-while-disclosing-less.md).
+
+## How can a pseudonym survive a change of provider?
+
+A long-standing contributor wants to carry a record of accepted work to a new account. Asking the old platform to announce the connection is simple if it is still cooperative. It also links the two public histories permanently. The contributor could instead present selected project receipts privately to a new client and ask earlier reviewers to confirm continuity.
+
+Those receipts can establish past work while leaving a dispute over control of the old account unresolved. If someone else also claims the pseudonym, suspend disputed powers, hear evidence from both sides and allow unrelated work under a fresh name. Preserve a route to [collect an earlier debt](../identity-reputation-and-collateral/what-travels-between-communities.md) without requiring public disclosure of every account.
